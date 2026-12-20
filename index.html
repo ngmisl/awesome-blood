@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Awesome Blood: zero-unsafe systems language resources</title>
+<meta name="description" content="Curated resources for Blood, memory-safe systems language with zero unsafe, refinement types and typed effects. Compiler source not public yet, five CLI tools live, honest limits.">
+<link rel="canonical" href="https://ngmisl.github.io/awesome-blood/">
+<link rel="alternate" type="text/markdown" href="https://ngmisl.github.io/awesome-blood/index.md" title="Awesome Blood in markdown">
+<link rel="alternate" type="text/plain" href="https://ngmisl.github.io/awesome-blood/llms.txt" title="llms.txt">
+<meta property="og:title" content="Awesome Blood">
+<meta property="og:description" content="Zero unsafe, refinement types, typed effects. Tools live, compiler source not public yet. Watch it, test the tools.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://ngmisl.github.io/awesome-blood/">
+<meta property="og:site_name" content="Awesome Blood"><meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://ngmisl.github.io/awesome-blood/og-image.png"><meta property="og:image:secure_url" content="https://ngmisl.github.io/awesome-blood/og-image.png">
+<meta property="og:image:type" content="image/png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Awesome Blood, pixel pastel card: Zero unsafe. Tools live. Compiler not public yet.">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Awesome Blood">
+<meta name="twitter:description" content="Curated Blood resources, honest limits. Five CLI tools live, compiler and stdlib source not public yet.">
+<meta name="twitter:image" content="https://ngmisl.github.io/awesome-blood/og-image.png">
+<meta name="twitter:image:alt" content="Awesome Blood, pixel pastel card: Zero unsafe. Tools live. Compiler not public yet.">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"Awesome Blood","url":"https://ngmisl.github.io/awesome-blood/","description":"Curated resources for Blood, zero-unsafe systems language. Compiler source not public yet.","inLanguage":"en","image":"https://ngmisl.github.io/awesome-blood/og-image.png","about":{"@type":"SoftwareSourceCode","name":"Blood","codeRepository":"https://github.com/anomalyco/blood","programmingLanguage":"Blood"},"sameAs":["https://github.com/ngmisl/awesome-blood"],"hasPart":[{"@type":"WebPage","name":"AI agent instructions","url":"https://ngmisl.github.io/awesome-blood/ai-agent-instructions.md"},{"@type":"WebPage","name":"Markdown homepage","url":"https://ngmisl.github.io/awesome-blood/index.md"}]}
+</script>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fff8ec;color:#263238;font-family:Georgia,serif;line-height:1.55}
+.wrap{max-width:980px;margin:auto;padding:28px 20px 64px}.mono{font-family:ui-monospace,Menlo,monospace;letter-spacing:.08em;text-transform:uppercase;font-size:12px}
+h1{font-size:clamp(44px,8vw,84px);line-height:.95;margin:12px 0}h2{font-size:32px;margin:42px 0 14px}a{color:#7a1f2b}
+.hero{border:3px solid #263238;background:#ffe9ec;box-shadow:8px 8px 0 #263238;padding:28px}
+.warn{background:#fff3b0;border:3px solid #263238;padding:16px;margin:22px 0;box-shadow:5px 5px 0 #263238}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{border:3px solid #263238;padding:18px;box-shadow:5px 5px 0 #263238}.card:nth-child(1){background:#d8f3dc}.card:nth-child(2){background:#caf0f8}.card:nth-child(3){background:#ffe5ec}.card:nth-child(4){background:#e7c6ff}.card:nth-child(5){background:#ffecd1}.card:nth-child(6){background:#d9ed92}
+.num{font-family:ui-monospace,monospace;font-weight:700}.pixel{display:grid;grid-template-columns:repeat(8,12px);gap:2px;margin:18px 0}.pixel i{width:12px;height:12px;background:#263238}.pixel i:nth-child(3n){background:#ef476f}.pixel i:nth-child(4n){background:#06d6a0}.pixel i:nth-child(5n){background:#ffd166}
+code{background:#263238;color:#fff8ec;padding:2px 6px}footer{margin-top:48px}
+</style></head><body><main class="wrap">
+<section class="hero"><div class="mono">Curated list / checked 20 Dec 2026</div><nav class="mono" aria-label="Site"><a href="skill.md">Skill</a> / <a href="playbook.md">Playbook</a> / <a href="llms.txt">llms.txt</a> / <a href="index.md">Markdown</a></nav><h1>Awesome<br>Blood</h1>
+<div class="pixel" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<p>Resources for <a href="https://blood-lang.org/">Blood</a>, a memory-safe systems language with zero unsafe, refinement types, typed effects and no garbage collector.</p>
+<p><strong>Watch it. Test the tools. Do not build on it yet.</strong></p></section>
+<div class="warn"><strong>Compiler not public.</strong> Compiler and standard library source are not public yet, checked 20 Dec 2026. The official repo holds README, LICENSE and SECURITY only. Five CLI tools are live as binaries. Safety and speed claims cannot be audited until source lands.</div>
+<h2>Live tools</h2><div class="grid"><article class="card"><div class="num">01</div><h3><a href="https://blood-lang.org/bgrep">bgrep</a></h3><p>Drop-in for rg. 1.15-1.99x faster than ripgrep 16 on repos, 3.26x on -z .zst, vendor M5 Max bench.</p></article><article class="card"><div class="num">02</div><h3><a href="https://blood-lang.org/bfd">bfd</a></h3><p>Drop-in for fd. 1.88x faster, 3.58x less RAM, vendor claim.</p></article><article class="card"><div class="num">03</div><h3><a href="https://blood-lang.org/bdu">bdu</a></h3><p>Drop-in for du/dua/dust. 1.12x faster than dua, 12.6x less RAM than dust, vendor claim.</p></article><article class="card"><div class="num">04</div><h3><a href="https://blood-lang.org/bjq">bjq</a></h3><p>Drop-in for jq/jaq. 7.28x faster than jaq, 14.96x NDJSON, vendor claim.</p></article><article class="card"><div class="num">05</div><h3><a href="https://blood-lang.org/bawk">bawk</a></h3><p>Drop-in for gawk/mawk. 3.04x faster than fastest rival, vendor claim.</p></article><article class="card"><div class="num">06</div><h3><a href="https://github.com/anomalyco/blood">anomalyco/blood</a></h3><p>Official repo, MIT. README, LICENSE, SECURITY only. Compiler source next week, not public yet.</p></article></div>
+<h2>Install</h2><p><code>brew install anomalyco/tap/blood-tools</code> on macOS arm64 and Linux, or per-tool scripts on blood-lang.org. Read any curl-to-shell script before running it.</p>
+<h2>Concepts worth stealing</h2><ul><li>Effects as capabilities: tests replace filesystem or clock at compile time.</li><li>Zero unsafe as guarantee: SIMD loads proved in bounds.</li><li>Definition-addressed store: cheap rechecks, merging, worktrees.</li><li>Ship real tools first, benchmarks with verify commands and stated losses.</li></ul>
+<footer class="mono"><a href="https://github.com/ngmisl/awesome-blood">GitHub repo</a> / <a href="index.md">Markdown</a> / <a href="llms.txt">llms.txt</a> / <a href="ai-agent-instructions.md">Agent brief</a> / <a href="skill.md">Skill</a> / <a href="playbook.md">Playbook</a> / <a href="https://github.com/ngmisl/awesome-blood/blob/master/LICENSE">License: MITNC-1.0</a> (source-available, not OSI open source) / No invented projects</footer>
+</main></body></html>

@@ -1,0 +1,96 @@
+# Awesome Blood
+
+Curated resources for [Blood](https://blood-lang.org/), a memory-safe
+systems language with zero unsafe, refinement types, typed effects,
+value semantics, no garbage collector, native and wasm targets.
+
+Status warning, read first: Compiler and standard library source are not public yet, checked 20 Dec 2026. The official repo holds README, LICENSE and SECURITY only. Five CLI tools are live as binaries. Safety and speed claims cannot be audited until source lands.
+This list exists so claims, tools and limits are tracked honestly.
+No invented projects. Checked 20 Dec 2026.
+
+## Official
+
+- [blood-lang.org](https://blood-lang.org/) - site, tools, benchmarks.
+- [anomalyco/blood](https://github.com/anomalyco/blood) - official repo,
+  MIT, created 12 Dec 2026. Currently README, LICENSE, SECURITY only.
+  Compiler and stdlib source promised next week, not public yet.
+- [bgrep](https://blood-lang.org/bgrep) - ripgrep-compatible search,
+  detailed benchmarks, limits and verify commands.
+
+## Live tools, written in Blood
+
+- [bgrep](https://blood-lang.org/bgrep) - drop-in for rg. 1.15-1.99x faster than ripgrep 16 on repos, 3.26x on -z .zst, vendor M5 Max bench.
+- [bfd](https://blood-lang.org/bfd) - drop-in for fd. 1.88x faster, 3.58x less RAM, vendor claim.
+- [bdu](https://blood-lang.org/bdu) - drop-in for du/dua/dust. 1.12x faster than dua, 12.6x less RAM than dust, vendor claim.
+- [bjq](https://blood-lang.org/bjq) - drop-in for jq/jaq. 7.28x faster than jaq, 14.96x NDJSON, vendor claim.
+- [bawk](https://blood-lang.org/bawk) - drop-in for gawk/mawk. 3.04x faster than fastest rival, vendor claim.
+
+Install all five: `brew install anomalyco/tap/blood-tools`
+(macOS arm64 and Linux), or per-tool install scripts on blood-lang.org.
+Read any curl-to-shell script before running it.
+
+## Claims, labelled vendor claims until source lands
+
+- Zero unsafe in compiler, stdlib and tools. Unauditable today.
+- Refinement types prove bounds at compile time.
+- Typed effects: functions declare services used (Fs, Net, Tasks,
+  Arena) and errors they can fail with (needs / fails).
+- Incremental, definition-addressed compiler: recheck in milliseconds.
+- bgrep limits stated plainly: no CJK code pages, PCRE without
+  recursion/conditionals/verbs, no --pre/--generate, no musl/Alpine,
+  no Intel macOS. Platforms macOS arm64, Linux x86_64/arm64 glibc
+  2.34+, Windows x86_64.
+
+## Community
+
+- [rattle-vs-rust](https://github.com/ngmisl/rattle-vs-rust) - wc clone
+  in Rattle and Rust, with Blood on its published claims. No Blood
+  version exists: compiler not public, so no language reference to
+  write against. That absence is the finding.
+- [awesome-rattle](https://github.com/ngmisl/awesome-rattle) - sister
+  list for Anthropic Rattle, verified programs, opposite maturity:
+  source public, not maintained.
+
+Community section is honestly near-empty. Add only things that exist
+and that you have opened.
+
+## Concepts worth stealing
+
+- Effects as capability declarations: test replaces filesystem or
+  clock at compile time, in-memory handlers, static dispatch.
+- Zero unsafe as a language guarantee, not a lint: SIMD loads proved
+  in bounds instead of documented safety preconditions.
+- Definition-addressed store: merging, worktrees and rechecks cheap.
+- Ship real tools first: five drop-in CLIs are the proof surface,
+  benchmarks with verify commands and stated losses.
+
+## Verdict
+
+Watch it, test the tools, do not build on the language yet. Revisit
+when compiler and stdlib source land with a language reference, then
+audit zero-unsafe claims and reproduce benchmarks.
+
+## Contributing
+
+One line each: what it is, why it matters, maturity. Vendor claims
+labelled as vendor claims. No production claims before source.
+
+## License
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
+This list, site text and examples are licensed under the
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)
+(`LicenseRef-MITNC-1.0`): MIT-style terms for everyone except
+Anthropic, PBC and its affiliates, personnel acting on its behalf,
+and its crawlers, training/evaluation pipelines, products and
+internal research models. All text-and-data-mining rights are
+reserved, including under EU DSM Directive Art. 4(3).
+
+Note: this is source-available, not OSI Open Source or FSF Free
+Software. The Open Source Definition (section 5) forbids
+discrimination against persons or groups, so a license excluding a
+named company cannot be OSI-approved. GitHub displays it as Other.
+
+Blood itself is separate: MIT, anomalyco/blood. This license covers
+only this repository's own material, not Blood or linked projects.
