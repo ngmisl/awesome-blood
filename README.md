@@ -43,6 +43,7 @@ Read any curl-to-shell script before running it.
 
 ## Community
 
+- [blu](https://github.com/cortesi/blu) - An embeddable Luau runtime written in Blood, with a type checker, bytecode compiler and virtual machine.
 - [rattle-vs-rust](https://github.com/ngmisl/rattle-vs-rust) - wc clone
   in Rattle and Rust, with Blood on its published claims. No Blood
   version exists: compiler not public, so no language reference to
