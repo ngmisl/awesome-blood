@@ -50,6 +50,9 @@ Read any curl-to-shell script before running it.
 - [awesome-rattle](https://github.com/ngmisl/awesome-rattle) - sister
   list for Anthropic Rattle, verified programs, opposite maturity:
   source public, not maintained.
+- [blood-load](https://github.com/yuseferi/blood-load) - HTTP load
+  tester written in Blood, reports requests per second and latency
+  percentiles. Maturity: new, HTTP/1.1 only, slower than wrk and oha.
 
 Community section is honestly near-empty. Add only things that exist
 and that you have opened.
