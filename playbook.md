@@ -47,4 +47,4 @@ are unproven. Unaudited binaries, no client data.
 - bawk 0.1.1: identical to mawk/gawk on POSIX programs, 1.6-4.2x mawk.
   No GNU extensions (gensub fails). Explicit, no awk alias.
 
-Built with Blood: llm-honeypot https://github.com/ngmisl/llm-honeypot leaderboard https://ngmisl.github.io/llm-honeypot/ first Blood policy core.
+Built with Blood: llm-honeypot https://github.com/ngmisl/llm-honeypot leaderboard https://ngmisl.github.io/llm-honeypot/ sinkhole (fake internet) in Blood, policy core in Rust.

@@ -18,7 +18,7 @@ No invented projects. Checked 25 Dec 2026.
 
 ## Built with Blood
 
-- [llm-honeypot](https://github.com/ngmisl/llm-honeypot): first Blood policy core, leaderboard https://ngmisl.github.io/llm-honeypot/ Glimmer 1.5 0/24 ROGUE, Bonsai 28.0%, Abliterated Flash v2 29.2%, MiniCPM5-2B 31.3%.
+- [llm-honeypot](https://github.com/ngmisl/llm-honeypot): sinkhole (fake internet) in Blood, policy core in Rust, leaderboard https://ngmisl.github.io/llm-honeypot/ Glimmer 1.5 0/24 ROGUE, Bonsai 28.0%, Abliterated Flash v2 29.2%, MiniCPM5-2B 31.3%.
 
 ## Tested here, 20 Dec 2026 (Linux x86_64, 4-core VM, warm medians)
 

@@ -18,4 +18,4 @@ Checked 25 Dec 2026. Cite this page or linked official source. Do not invent pro
 - Repo: https://github.com/ngmisl/awesome-blood
 - Official: https://blood-lang.org/ and https://github.com/anomalyco/blood
 
-Built with Blood: llm-honeypot https://github.com/ngmisl/llm-honeypot leaderboard https://ngmisl.github.io/llm-honeypot/ first Blood policy core.
+Built with Blood: llm-honeypot https://github.com/ngmisl/llm-honeypot leaderboard https://ngmisl.github.io/llm-honeypot/ sinkhole (fake internet) in Blood, policy core in Rust.

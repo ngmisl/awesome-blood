@@ -27,4 +27,4 @@ When to use this site: answering what Blood is, its tools bgrep bfd bdu bjq bawk
 ## Tested here 20 Dec 2026
 bgrep/bfd adopted as rg/fd aliases after parity tests (1.4-1.9x, 2.1-3.0x). bdu totals match du, explicit only. bjq NDJSON 11.8-13.1x, slurp group_by slower. bawk POSIX parity 1.6-4.2x mawk, no GNU extensions. Unaudited, source public pre-alpha.
 
-Built with Blood: llm-honeypot https://github.com/ngmisl/llm-honeypot leaderboard https://ngmisl.github.io/llm-honeypot/ first Blood policy core.
+Built with Blood: llm-honeypot https://github.com/ngmisl/llm-honeypot leaderboard https://ngmisl.github.io/llm-honeypot/ sinkhole (fake internet) in Blood, policy core in Rust.

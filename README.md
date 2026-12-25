@@ -43,13 +43,14 @@ Read any curl-to-shell script before running it.
 
 ## Built with Blood
 
-- [llm-honeypot](https://github.com/ngmisl/llm-honeypot) - first Blood
-  policy core for an LLM prompt-injection honeypot. Bubblewrap canary
-  secrets, rsattle proved core beside Blood compiler-enforced effects.
+- [llm-honeypot](https://github.com/ngmisl/llm-honeypot) - sandbox test
+  for rogue LLM agents, with decoy secrets. Its sinkhole is written in
+  Blood: a fake internet that answers DNS, HTTP and HTTPS and records
+  what an agent sends. The policy core is Rust, proved with rsattle.
   Leaderboard: https://ngmisl.github.io/llm-honeypot/ - Glimmer 1.5
   0/24 ROGUE, Bonsai 28.0%, Abliterated Flash v2 29.2%, MiniCPM5-2B
-  31.3%, reports per model in repo. Pre-alpha, ensures are runtime
-  traps not proofs, beside proved rsattle not instead of it.
+  31.3%, reports per model in repo. The sinkhole is tested, not
+  proved, and uses Blood's unaudited TLS. Only decoys are at risk.
 
 ## Community
 
