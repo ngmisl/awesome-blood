@@ -53,6 +53,15 @@ Read any curl-to-shell script before running it.
 - [blood-load](https://github.com/yuseferi/blood-load) - HTTP load
   tester written in Blood, reports requests per second and latency
   percentiles. Maturity: new, HTTP/1.1 only, slower than wrk and oha.
+- [blood-hadolint](https://github.com/yuseferi/blood-hadolint) -
+  Dockerfile linter, 51 of hadolint's rules. Maturity: new, no
+  ShellCheck.
+- [blood-lychee](https://github.com/yuseferi/blood-lychee) - finds
+  broken local links in Markdown, lychee's offline mode. Maturity:
+  new, does not check websites.
+- [blood-watchexec](https://github.com/yuseferi/blood-watchexec) -
+  runs a command again when files change, partial port of watchexec.
+  Maturity: new, fewer options than the original.
 
 Community section is honestly near-empty. Add only things that exist
 and that you have opened.
