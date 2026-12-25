@@ -2,9 +2,9 @@
 
 Use when evaluating Blood language, bgrep/bfd/bdu/bjq/bawk, awesome-blood. Site: https://ngmisl.github.io/awesome-blood/ Playbook: https://ngmisl.github.io/awesome-blood/playbook.md
 
-## Standing verdict (checked 20 Dec 2026)
+## Standing verdict (checked 25 Dec 2026)
 
-Watch, test tools only, do not build on language. Compiler and standard library source are not public yet, checked 20 Dec 2026. The official repo holds README, LICENSE and SECURITY only. Five CLI tools are live as binaries. Safety and speed claims cannot be audited until source lands. Revisit when compiler/stdlib source and language reference land.
+Blood live pre-alpha, experiments only. Blood is live, checked 25 Dec 2026: compiler, stdlib, pkg, apps and skills source public in anomalyco/blood (dev branch, MIT), blood 0.0.22 installed and tested here. Pre-alpha, no back-compat before 1.0, crypto/TLS unaudited, do not use in production. Ensures are runtime traps, not proofs. Audit zero-unsafe and crypto claims.
 
 ## Rules
 - Fit screen before verdict: cost, where it runs, what it displaces, default access safety. Read install scripts before curl-to-shell.
@@ -29,3 +29,5 @@ are unproven. Unaudited binaries, no client data.
   regex 1.1x, slurp group_by 0.73x (slower). Explicit for NDJSON.
 - bawk 0.1.1: identical to mawk/gawk on POSIX programs, 1.6-4.2x mawk.
   No GNU extensions (gensub fails). Explicit, no awk alias.
+
+Built with Blood: llm-honeypot https://github.com/ngmisl/llm-honeypot leaderboard https://ngmisl.github.io/llm-honeypot/ first Blood policy core.

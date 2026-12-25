@@ -4,9 +4,9 @@ Curated resources for [Blood](https://blood-lang.org/), a memory-safe
 systems language with zero unsafe, refinement types, typed effects,
 value semantics, no garbage collector, native and wasm targets.
 
-Status warning, read first: Compiler and standard library source are not public yet, checked 20 Dec 2026. The official repo holds README, LICENSE and SECURITY only. Five CLI tools are live as binaries. Safety and speed claims cannot be audited until source lands.
+Status, read first: Blood is live, checked 25 Dec 2026: compiler, stdlib, pkg, apps and skills source public in anomalyco/blood (dev branch, MIT), blood 0.0.22 installed and tested here. Pre-alpha, no back-compat before 1.0, crypto/TLS unaudited, do not use in production. Ensures are runtime traps, not proofs.
 This list exists so claims, tools and limits are tracked honestly.
-No invented projects. Checked 20 Dec 2026.
+No invented projects. Checked 25 Dec 2026.
 
 
 ## Live tools
@@ -15,6 +15,10 @@ No invented projects. Checked 20 Dec 2026.
 3. [bdu](https://blood-lang.org/bdu): drop-in for du/dua/dust. 1.12x faster than dua, 12.6x less RAM than dust, vendor claim.
 4. [bjq](https://blood-lang.org/bjq): drop-in for jq/jaq. 7.28x faster than jaq, 14.96x NDJSON, vendor claim.
 5. [bawk](https://blood-lang.org/bawk): drop-in for gawk/mawk. 3.04x faster than fastest rival, vendor claim.
+
+## Built with Blood
+
+- [llm-honeypot](https://github.com/ngmisl/llm-honeypot): first Blood policy core, leaderboard https://ngmisl.github.io/llm-honeypot/ Glimmer 1.5 0/24 ROGUE, Bonsai 28.0%, Abliterated Flash v2 29.2%, MiniCPM5-2B 31.3%.
 
 ## Tested here, 20 Dec 2026 (Linux x86_64, 4-core VM, warm medians)
 

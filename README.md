@@ -4,16 +4,16 @@ Curated resources for [Blood](https://blood-lang.org/), a memory-safe
 systems language with zero unsafe, refinement types, typed effects,
 value semantics, no garbage collector, native and wasm targets.
 
-Status warning, read first: Compiler and standard library source are not public yet, checked 20 Dec 2026. The official repo holds README, LICENSE and SECURITY only. Five CLI tools are live as binaries. Safety and speed claims cannot be audited until source lands.
+Status, read first: Blood is live, checked 25 Dec 2026: compiler, stdlib, pkg, apps and skills source public in anomalyco/blood (dev branch, MIT), blood 0.0.22 installed and tested here. Pre-alpha, no back-compat before 1.0, crypto/TLS unaudited, do not use in production. Ensures are runtime traps, not proofs.
 This list exists so claims, tools and limits are tracked honestly.
-No invented projects. Checked 20 Dec 2026.
+No invented projects. Checked 25 Dec 2026.
 
 ## Official
 
 - [blood-lang.org](https://blood-lang.org/) - site, tools, benchmarks.
 - [anomalyco/blood](https://github.com/anomalyco/blood) - official repo,
-  MIT, created 12 Dec 2026. Currently README, LICENSE, SECURITY only.
-  Compiler and stdlib source promised next week, not public yet.
+  MIT, created 12 Dec 2026. Compiler, std, pkg, apps, skills public
+  on dev branch, checked 25 Dec 2026. Pre-alpha, blood 0.0.22 live.
 - [bgrep](https://blood-lang.org/bgrep) - ripgrep-compatible search,
   detailed benchmarks, limits and verify commands.
 
@@ -29,9 +29,9 @@ Install all five: `brew install anomalyco/tap/blood-tools`
 (macOS arm64 and Linux), or per-tool install scripts on blood-lang.org.
 Read any curl-to-shell script before running it.
 
-## Claims, labelled vendor claims until source lands
+## Claims, labelled vendor claims until audited
 
-- Zero unsafe in compiler, stdlib and tools. Unauditable today.
+- Zero unsafe in compiler, stdlib and tools. Source public, unaudited.
 - Refinement types prove bounds at compile time.
 - Typed effects: functions declare services used (Fs, Net, Tasks,
   Arena) and errors they can fail with (needs / fails).
@@ -41,18 +41,26 @@ Read any curl-to-shell script before running it.
   no Intel macOS. Platforms macOS arm64, Linux x86_64/arm64 glibc
   2.34+, Windows x86_64.
 
+## Built with Blood
+
+- [llm-honeypot](https://github.com/ngmisl/llm-honeypot) - first Blood
+  policy core for an LLM prompt-injection honeypot. Bubblewrap canary
+  secrets, rsattle proved core beside Blood compiler-enforced effects.
+  Leaderboard: https://ngmisl.github.io/llm-honeypot/ - Glimmer 1.5
+  0/24 ROGUE, Bonsai 28.0%, Abliterated Flash v2 29.2%, MiniCPM5-2B
+  31.3%, reports per model in repo. Pre-alpha, ensures are runtime
+  traps not proofs, beside proved rsattle not instead of it.
+
 ## Community
 
 - [rattle-vs-rust](https://github.com/ngmisl/rattle-vs-rust) - wc clone
   in Rattle and Rust, with Blood on its published claims. No Blood
-  version exists: compiler not public, so no language reference to
-  write against. That absence is the finding.
+  version exists in that repo.
 - [awesome-rattle](https://github.com/ngmisl/awesome-rattle) - sister
   list for Anthropic Rattle, verified programs, opposite maturity:
   source public, not maintained.
 
-Community section is honestly near-empty. Add only things that exist
-and that you have opened.
+Add only things that exist and that you have opened.
 
 ## Concepts worth stealing
 
@@ -82,9 +90,9 @@ are unproven. Unaudited binaries, no client data.
 
 ## Verdict
 
-Watch it, test the tools, do not build on the language yet. Revisit
-when compiler and stdlib source land with a language reference, then
-audit zero-unsafe claims and reproduce benchmarks.
+Blood is live and usable for experiments and policy cores. Pre-alpha:
+no production, no client data, audit zero-unsafe and crypto claims
+before trusting them.
 
 ## Contributing
 

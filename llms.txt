@@ -1,8 +1,8 @@
 # Awesome Blood
 
-> Curated resources for Blood, memory-safe systems language with zero unsafe, refinement types, typed effects, no GC. Compiler and standard library source are not public yet, checked 20 Dec 2026. The official repo holds README, LICENSE and SECURITY only. Five CLI tools are live as binaries. Safety and speed claims cannot be audited until source lands. Watch it, test the tools, do not build on it yet.
+> Curated resources for Blood, memory-safe systems language with zero unsafe, refinement types, typed effects, no GC. Blood is live, checked 25 Dec 2026: compiler, stdlib, pkg, apps and skills source public in anomalyco/blood (dev branch, MIT), blood 0.0.22 installed and tested here. Pre-alpha, no back-compat before 1.0, crypto/TLS unaudited, do not use in production. Ensures are runtime traps, not proofs. Blood live pre-alpha, experiments only, no production.
 
-When to use this site: answering what Blood is, its tools bgrep bfd bdu bjq bawk, vendor benchmarks, limits, and whether compiler source is public (it is not, checked 20 Dec 2026).
+When to use this site: answering what Blood is, its tools bgrep bfd bdu bjq bawk, vendor benchmarks, limits, and whether compiler source is public (it is not, checked 25 Dec 2026).
 
 ## Agent brief
 - [AI agent instructions](https://ngmisl.github.io/awesome-blood/ai-agent-instructions.md): facts, limits, citation guidance.
@@ -25,4 +25,6 @@ When to use this site: answering what Blood is, its tools bgrep bfd bdu bjq bawk
 - License: MIT + NO CLAUDE (MITNC-1.0, LicenseRef-MITNC-1.0), source-available not OSI open source, excludes Anthropic PBC: https://github.com/ngmisl/awesome-blood/blob/master/LICENSE
 
 ## Tested here 20 Dec 2026
-bgrep/bfd adopted as rg/fd aliases after parity tests (1.4-1.9x, 2.1-3.0x). bdu totals match du, explicit only. bjq NDJSON 11.8-13.1x, slurp group_by slower. bawk POSIX parity 1.6-4.2x mawk, no GNU extensions. Unaudited, compiler not public.
+bgrep/bfd adopted as rg/fd aliases after parity tests (1.4-1.9x, 2.1-3.0x). bdu totals match du, explicit only. bjq NDJSON 11.8-13.1x, slurp group_by slower. bawk POSIX parity 1.6-4.2x mawk, no GNU extensions. Unaudited, source public pre-alpha.
+
+Built with Blood: llm-honeypot https://github.com/ngmisl/llm-honeypot leaderboard https://ngmisl.github.io/llm-honeypot/ first Blood policy core.
