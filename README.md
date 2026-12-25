@@ -68,6 +68,9 @@ Read any curl-to-shell script before running it.
 - [blood-repocheck](https://github.com/yuseferi/blood-repocheck) -
   checks workflows, Dockerfiles and Markdown links in one run.
   Maturity: new, no shell scripts or websites.
+- [blood-contrib](https://github.com/yuseferi/blood-contrib) -
+  community packages in one repo that takes pull requests. Maturity:
+  new, one package so far (Dockerfile reader).
 
 Community section is honestly near-empty. Add only things that exist
 and that you have opened.
