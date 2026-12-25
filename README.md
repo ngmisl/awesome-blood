@@ -62,6 +62,12 @@ Read any curl-to-shell script before running it.
 - [blood-watchexec](https://github.com/yuseferi/blood-watchexec) -
   runs a command again when files change, partial port of watchexec.
   Maturity: new, fewer options than the original.
+- [blood-actionlint](https://github.com/yuseferi/blood-actionlint) -
+  checks GitHub Actions workflows, port of actionlint. Maturity: new,
+  no ShellCheck.
+- [blood-repocheck](https://github.com/yuseferi/blood-repocheck) -
+  checks workflows, Dockerfiles and Markdown links in one run.
+  Maturity: new, no shell scripts or websites.
 
 Community section is honestly near-empty. Add only things that exist
 and that you have opened.
