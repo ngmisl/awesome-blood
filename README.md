@@ -125,6 +125,8 @@ before trusting them.
 
 One line each: what it is, why it matters, maturity. Vendor claims
 labelled as vendor claims. No production claims before source.
+Agents, and anyone who builds with Blood: [AGENTS.md](AGENTS.md) has the
+rules for this list and the gotchas we ran into.
 
 ## License
 
