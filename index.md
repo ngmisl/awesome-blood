@@ -20,6 +20,7 @@ No invented projects. Checked 25 Dec 2026.
 
 - [llm-honeypot](https://github.com/ngmisl/llm-honeypot): sinkhole (fake internet) in Blood, policy core in Rust, leaderboard https://ngmisl.github.io/llm-honeypot/ Glimmer 1.5 0/24 ROGUE, Bonsai 28.0%, Abliterated Flash v2 29.2%, MiniCPM5-2B 31.3%.
 - [blood-browser](https://github.com/context-dot-dev/blood-browser): headless browser by Context.dev for scraping and automation, MIT. Vendor claims: one 26 MB file, 3.8x faster and 34x less memory than headless Chromium on a 933-page crawl. Pre-alpha, no security audit, worker processes are not a sandbox. Pinned to Blood 0.0.21. Docs read 26 Dec 2026, not tested here.
+- [cordn-connector](https://github.com/ngmisl/cordn-connector): bot in Blood that posts GitHub repository updates to a Cordn chat, this list's updates included. Git and the official Cordn client do network and encryption, Blood does the logic. Blood 0.0.23, tests 14/14, running as a systemd service since 26 Dec 2026.
 
 ## Tested here, 20 Dec 2026 (Linux x86_64, 4-core VM, warm medians)
 

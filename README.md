@@ -71,6 +71,12 @@ Read any curl-to-shell script before running it.
   crawl, 71% of the web platform's script tests pass. Pre-alpha, no
   security audit, its worker processes are not a sandbox. Pinned to
   Blood 0.0.21. Docs read 26 Dec 2026, not tested here.
+- [cordn-connector](https://github.com/ngmisl/cordn-connector) - bot
+  written in Blood that posts GitHub repository updates to a Cordn
+  chat. This list's own updates land in the Awesome Blood channel.
+  Git and the official Cordn client do the network and encryption
+  work, Blood does the logic. Blood 0.0.23, tests 14/14, running
+  here as a systemd service since 26 Dec 2026.
 
 ## Community
 
