@@ -55,6 +55,14 @@ Read any curl-to-shell script before running it.
   0/24 ROGUE, Bonsai 28.0%, Abliterated Flash v2 29.2%, MiniCPM5-2B
   31.3%, reports per model in repo. The sinkhole is tested, not
   proved, and uses Blood's unaudited TLS. Only decoys are at risk.
+- [blood-browser](https://github.com/context-dot-dev/blood-browser) -
+  headless browser by Context.dev for scraping and automation, MIT.
+  HTML, Markdown, screenshots and PDFs. Works with Playwright,
+  Puppeteer, Selenium and MCP. Vendor claims: one 26 MB file, 3.8x
+  faster and 34x less memory than headless Chromium on a 933-page
+  crawl, 71% of the web platform's script tests pass. Pre-alpha, no
+  security audit, its worker processes are not a sandbox. Pinned to
+  Blood 0.0.21. Docs read 26 Dec 2026, not tested here.
 
 ## Community
 
