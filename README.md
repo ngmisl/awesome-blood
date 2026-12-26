@@ -1,5 +1,13 @@
 # Awesome Blood
 
+[![Latest Blood version](https://img.shields.io/github/v/tag/anomalyco/blood?filter=v*&sort=semver&label=latest%20Blood&color=7a1f2b)](https://github.com/anomalyco/blood/releases)
+[![Tested with Blood 0.0.23](https://img.shields.io/badge/tested%20with-Blood%200.0.23-2a9d8f)](https://github.com/ngmisl/llm-honeypot/actions)
+[![Status: pre-alpha](https://img.shields.io/badge/status-pre--alpha-orange)](#verdict)
+[![Crypto and TLS: unaudited](https://img.shields.io/badge/crypto%20%26%20TLS-unaudited-red)](https://github.com/anomalyco/blood/blob/v0.0.23/.github/SECURITY.md)
+[![Site](https://img.shields.io/website?url=https%3A%2F%2Fngmisl.github.io%2Fawesome-blood%2F&label=site&up_message=live&down_message=down)](https://ngmisl.github.io/awesome-blood/)
+[![List last updated](https://img.shields.io/github/last-commit/ngmisl/awesome-blood?label=list%20updated)](https://github.com/ngmisl/awesome-blood/commits/master)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 Curated resources for [Blood](https://blood-lang.org/), a memory-safe,
 pre-alpha systems language with refinement types, typed effects,
 value semantics, no garbage collector, native and wasm targets.
@@ -113,8 +121,6 @@ One line each: what it is, why it matters, maturity. Vendor claims
 labelled as vendor claims. No production claims before source.
 
 ## License
-
-[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 
 This list, site text and examples are licensed under the
 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)
