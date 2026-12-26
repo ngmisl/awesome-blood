@@ -67,8 +67,10 @@ Reproduced on Blood 0.0.23, Linux x86_64, 26 Dec 2026, unless a line says otherw
 
 ### SQLite (`bsqlite`)
 
-- **A locked database fails at once** with `Error.Busy`. Call `db.set_busy_timeout(…)` right after
-  opening it.
+- **A locked database fails at once** with `Error.Busy`, and `Database.open` itself can be the call that
+  fails. `set_busy_timeout` needs an open database, so it comes too late for that. Try the whole
+  open and read again, with a short pause. Six programs that open one WAL file at the same moment
+  are enough: 138 of 900 opens failed.
 - It reads a database that SQLite is writing to in WAL mode. Tests can use one in memory:
   `provide { std.sys.MemFs, std.sys.Clock.Test }`.
 
