@@ -86,6 +86,27 @@ Read any curl-to-shell script before running it.
 - [awesome-rattle](https://github.com/ngmisl/awesome-rattle) - sister
   list for Anthropic Rattle, verified programs, opposite maturity:
   source public, not maintained.
+- [blood-load](https://github.com/yuseferi/blood-load) - HTTP load
+  tester written in Blood, reports requests per second and latency
+  percentiles. Maturity: new, HTTP/1.1 only, slower than wrk and oha.
+- [blood-hadolint](https://github.com/yuseferi/blood-hadolint) -
+  Dockerfile linter, 51 of hadolint's rules. Maturity: new, no
+  ShellCheck.
+- [blood-lychee](https://github.com/yuseferi/blood-lychee) - finds
+  broken local links in Markdown, lychee's offline mode. Maturity:
+  new, does not check websites.
+- [blood-watchexec](https://github.com/yuseferi/blood-watchexec) -
+  runs a command again when files change, partial port of watchexec.
+  Maturity: new, fewer options than the original.
+- [blood-actionlint](https://github.com/yuseferi/blood-actionlint) -
+  checks GitHub Actions workflows, port of actionlint. Maturity: new,
+  no ShellCheck.
+- [blood-repocheck](https://github.com/yuseferi/blood-repocheck) -
+  checks workflows, Dockerfiles and Markdown links in one run.
+  Maturity: new, no shell scripts or websites.
+- [blood-contrib](https://github.com/yuseferi/blood-contrib) -
+  community packages in one repo that takes pull requests. Maturity:
+  new, one package so far (Dockerfile reader).
 
 Add only things that exist and that you have opened.
 
