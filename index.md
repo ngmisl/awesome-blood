@@ -4,7 +4,7 @@ Curated resources for [Blood](https://blood-lang.org/), a memory-safe
 systems language with zero unsafe, refinement types, typed effects,
 value semantics, no garbage collector, native and wasm targets.
 
-Status, read first: Blood is live, checked 25 Dec 2026: compiler, stdlib, pkg, apps and skills source public in anomalyco/blood (dev branch, MIT), blood 0.0.22 installed and tested here. Pre-alpha, no back-compat before 1.0, crypto/TLS unaudited, do not use in production. Ensures are runtime traps, not proofs.
+Status, read first: Blood is live, checked 26 Dec 2026: compiler, stdlib, pkg, apps and skills source public in anomalyco/blood (dev branch, MIT), blood 0.0.23 installed and tested here. Pre-alpha, no back-compat before 1.0, crypto/TLS unaudited, do not use in production. Ensures are runtime traps, not proofs. Blood's own security policy says its ownership checker still accepts some unsafe programs.
 This list exists so claims, tools and limits are tracked honestly.
 No invented projects. Checked 25 Dec 2026.
 

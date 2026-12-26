@@ -4,7 +4,7 @@ Curated resources for [Blood](https://blood-lang.org/), a memory-safe
 systems language with zero unsafe, refinement types, typed effects,
 value semantics, no garbage collector, native and wasm targets.
 
-Status, read first: Blood is live, checked 25 Dec 2026: compiler, stdlib, pkg, apps and skills source public in anomalyco/blood (dev branch, MIT), blood 0.0.22 installed and tested here. Pre-alpha, no back-compat before 1.0, crypto/TLS unaudited, do not use in production. Ensures are runtime traps, not proofs.
+Status, read first: Blood is live, checked 26 Dec 2026: compiler, stdlib, pkg, apps and skills source public in anomalyco/blood (dev branch, MIT), blood 0.0.23 installed and tested here. Pre-alpha, no back-compat before 1.0, crypto/TLS unaudited, do not use in production. Ensures are runtime traps, not proofs. Blood's own security policy says its ownership checker still accepts some unsafe programs.
 This list exists so claims, tools and limits are tracked honestly.
 No invented projects. Checked 25 Dec 2026.
 
@@ -13,7 +13,7 @@ No invented projects. Checked 25 Dec 2026.
 - [blood-lang.org](https://blood-lang.org/) - site, tools, benchmarks.
 - [anomalyco/blood](https://github.com/anomalyco/blood) - official repo,
   MIT, created 12 Dec 2026. Compiler, std, pkg, apps, skills public
-  on dev branch, checked 25 Dec 2026. Pre-alpha, blood 0.0.22 live.
+  on dev branch, checked 26 Dec 2026. Pre-alpha, blood 0.0.23 live.
 - [bgrep](https://blood-lang.org/bgrep) - ripgrep-compatible search,
   detailed benchmarks, limits and verify commands.
 
@@ -31,7 +31,11 @@ Read any curl-to-shell script before running it.
 
 ## Claims, labelled vendor claims until audited
 
-- Zero unsafe in compiler, stdlib and tools. Source public, unaudited.
+- Zero unsafe: true for the five tools' own code in 0.0.23 by text
+  search, not by audit. Not for the stdlib: `std.Unsafe` exists, and
+  std, the compiler and local `ffi` packages can use it. Downloaded
+  packages can't. See Blood's
+  [security policy](https://github.com/anomalyco/blood/blob/v0.0.23/.github/SECURITY.md).
 - Refinement types prove bounds at compile time.
 - Typed effects: functions declare services used (Fs, Net, Tasks,
   Arena) and errors they can fail with (needs / fails).

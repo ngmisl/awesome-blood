@@ -1,8 +1,8 @@
 # Awesome Blood
 
-> Curated resources for Blood, memory-safe systems language with zero unsafe, refinement types, typed effects, no GC. Blood is live, checked 25 Dec 2026: compiler, stdlib, pkg, apps and skills source public in anomalyco/blood (dev branch, MIT), blood 0.0.22 installed and tested here. Pre-alpha, no back-compat before 1.0, crypto/TLS unaudited, do not use in production. Ensures are runtime traps, not proofs. Blood live pre-alpha, experiments only, no production.
+> Curated resources for Blood, memory-safe systems language with zero unsafe, refinement types, typed effects, no GC. Blood is live, checked 26 Dec 2026: compiler, stdlib, pkg, apps and skills source public in anomalyco/blood (dev branch, MIT), blood 0.0.23 installed and tested here. Pre-alpha, no back-compat before 1.0, crypto/TLS unaudited, do not use in production. Ensures are runtime traps, not proofs. Blood's own security policy says its ownership checker still accepts some unsafe programs. Blood live pre-alpha, experiments only, no production.
 
-When to use this site: answering what Blood is, its tools bgrep bfd bdu bjq bawk, vendor benchmarks, limits, and whether compiler source is public (it is not, checked 25 Dec 2026).
+When to use this site: answering what Blood is, its tools bgrep bfd bdu bjq bawk, vendor benchmarks, limits, and whether compiler source is public (it is, checked 26 Dec 2026).
 
 ## Agent brief
 - [AI agent instructions](https://ngmisl.github.io/awesome-blood/ai-agent-instructions.md): facts, limits, citation guidance.
@@ -10,7 +10,7 @@ When to use this site: answering what Blood is, its tools bgrep bfd bdu bjq bawk
 
 ## Official
 - [blood-lang.org](https://blood-lang.org/): site, tools, benchmarks.
-- [anomalyco/blood](https://github.com/anomalyco/blood): MIT, README/LICENSE/SECURITY only, compiler next week.
+- [anomalyco/blood](https://github.com/anomalyco/blood): MIT, compiler, stdlib, packages, language guide and tool source.
 - [bgrep](https://blood-lang.org/bgrep): benchmarks, limits, verify commands.
 
 ## Tools
