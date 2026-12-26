@@ -1,7 +1,7 @@
 # Awesome Blood
 
-Curated resources for [Blood](https://blood-lang.org/), a memory-safe
-systems language with zero unsafe, refinement types, typed effects,
+Curated resources for [Blood](https://blood-lang.org/), a memory-safe,
+pre-alpha systems language with refinement types, typed effects,
 value semantics, no garbage collector, native and wasm targets.
 
 Status, read first: Blood is live, checked 26 Dec 2026: compiler, stdlib, pkg, apps and skills source public in anomalyco/blood (dev branch, MIT), blood 0.0.23 installed and tested here. Pre-alpha, no back-compat before 1.0, crypto/TLS unaudited, do not use in production. Ensures are runtime traps, not proofs. Blood's own security policy says its ownership checker still accepts some unsafe programs.
@@ -71,8 +71,8 @@ Add only things that exist and that you have opened.
 
 - Effects as capability declarations: test replaces filesystem or
   clock at compile time, in-memory handlers, static dispatch.
-- Zero unsafe as a language guarantee, not a lint: SIMD loads proved
-  in bounds instead of documented safety preconditions.
+- No unsafe code in downloaded packages, as a language rule, not a
+  lint: SIMD loads proved in bounds instead of documented safety preconditions.
 - Definition-addressed store: merging, worktrees and rechecks cheap.
 - Ship real tools first: five drop-in CLIs are the proof surface,
   benchmarks with verify commands and stated losses.
