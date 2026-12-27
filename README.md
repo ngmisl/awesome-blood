@@ -85,6 +85,7 @@ Read any curl-to-shell script before running it.
   same numbers to the last bit on 246 graphs. Blood 0.0.25, tests
   12/12. The page runs faster settings and can end on a slightly
   longer way. MITNC.
+- [blood-mail](https://github.com/simciudev/blood-mail) - Email library for Blood apps. Switch between SMTP, provider APIs and an in-memory test outbox without changing the message. Experimental, uses Blood's unaudited TLS.
 
 ## Community
 

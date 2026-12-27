@@ -37,3 +37,5 @@ Built with Blood: blood-browser https://github.com/context-dot-dev/blood-browser
 Built with Blood: cordn-connector https://github.com/ngmisl/cordn-connector bot in Blood that posts GitHub repository updates to a Cordn chat, this list's updates included. Git and the official Cordn client do network and encryption, Blood does the logic. Blood 0.0.25, tests 14/14, running since 26 Dec 2026.
 
 Built with Blood: blood-mold https://github.com/ngmisl/blood-mold slime mold that finds short ways through a maze, around stones or between several food points. Live page https://ngmisl.github.io/awesome-blood/blood-mold.html is Blood compiled to WebAssembly. Port of a Rust engine: the native programs gave the same numbers to the last bit on 246 graphs. Blood 0.0.25, tests 12/12. The page runs faster settings and can end on a slightly longer way. MITNC.
+
+Built with Blood: blood-mail https://github.com/simciudev/blood-mail Email library for Blood apps. Switch between SMTP, provider APIs and an in-memory test outbox without changing the message. Experimental, uses Blood's unaudited TLS.
