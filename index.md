@@ -108,9 +108,10 @@ by ngmisl follow the latest Blood, and their tests passed here with 0.0.26.
   Gets clean data out of a language model: you describe the fields, it checks
   the JSON reply and asks again with the exact errors. For OpenAI-compatible
   servers. By its own change log not yet tried with a live model. Version
-  0.3.1, 47 offline tests.
-  [Registry](https://blood.supply/registry/#/zul-qarnain/instructor).
-  Pinned to Blood 0.0.26. MIT.
+  0.3.1, 47 offline tests. Pinned to Blood 0.0.26. MIT.
+  [Registry page](https://blood.supply/registry/#/zul-qarnain/instructor).
+  **Disclaimer:** that registry is an outside service, not an official part of
+  Blood. We don't use it and haven't checked it. Use it at your own risk.
 - [blood-mail](https://github.com/simciudev/blood-mail) by simciudev -
   Email for Blood apps through 15 providers or your own SMTP server, and a
   test outbox in memory. By its own README, only Resend was tried with a real
