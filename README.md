@@ -168,6 +168,14 @@ The tools by yuseferi are new, pinned to Blood 0.0.22, and MIT.
 - [blood-repocheck](https://github.com/yuseferi/blood-repocheck) by yuseferi -
   Runs blood-actionlint, blood-hadolint and blood-lychee together, on your
   machine or as a GitHub Action.
+- [BloodVessel](https://github.com/z99wE/BloodVessel) by z99wE -
+  Checks container images and stores them by checksum, as one small program
+  without a background service. Also on
+  [npm](https://www.npmjs.com/package/bloodvessel). Experimental. 27 of 27
+  tests pass here, and it refused changed files and archives that try to write
+  outside their folder. Not a Docker replacement yet: in 0.1.0 a real image
+  could be imported here, but not fully unpacked or started. Pinned to Blood
+  0.0.26. MIT.
 - [blood-watchexec](https://github.com/yuseferi/blood-watchexec) by yuseferi -
   Runs a command again when files change, a partial port of watchexec. Fewer
   options than the original, no Windows.
