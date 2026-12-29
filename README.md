@@ -38,6 +38,7 @@ unaudited, do not use it in production. More under
   the source of the five tools.
 
 ## Tools from the Blood team
+- [BloodVessel](https://github.com/z99wE/BloodVessel) - Native container engine written in Blood: content-addressed blob store, OCI image verification, streaming SHA-256, verified rootfs assembly; one 0.8 MB static binary, no daemon (MIT).
 
 Install all five with `brew install anomalyco/tap/blood-tools` on macOS arm64
 and Linux, or with the install scripts on blood-lang.org. Read any
