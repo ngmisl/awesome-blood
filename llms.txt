@@ -85,10 +85,14 @@ projects by ngmisl follow the latest Blood, and their tests passed here with 0.0
   that pdftotext finds. Reads scans too, with blood-ocr. No encrypted files. MITNC.
 - [BloodRawr](https://github.com/Ennyw/bloodrawr) by Ennyw -
   Archive manager in a native window, and a joke about free trials that never
-  end. Opens RAR, 7z, ZIP and TAR, makes ZIPs. 1.4 MB on Windows, 3.6 MB on
-  Linux. The window is Blood, the C library libarchive reads the archives. No
-  passwords, and the Windows download isn't signed. By its own README not yet
-  tried on Windows 11 or a real Linux desktop. Made with Blood 0.0.25, not pinned. MIT.
+  end. Opens RAR, 7z, ZIP, TAR, ISO and more, makes ZIPs. 1.6 MB on Windows,
+  3.7 MB on Linux. There is also an
+  [MCP server](https://github.com/Ennyw/bloodrawr/tree/main/mcp) of about 800 KB
+  that lets AI apps list, read and search inside archives without extracting
+  them. Window and server are Blood, the C library libarchive reads the archives.
+  Passwords only for ZIPs, and only in the MCP server. The Windows and MCP
+  downloads aren't signed. By its own README not yet tried on Windows 11 or a
+  real Linux desktop. Blood 0.0.28, not pinned. MIT.
 - [Bloodstone](https://github.com/Psycarlo/bloodstone) by Psycarlo -
   Nostr relay for teams. Only members can read and write, unless you open it.
   Can also store the members' pictures and videos, and takes over settings and
