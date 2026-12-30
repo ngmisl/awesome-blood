@@ -70,7 +70,7 @@ current ones are unproven. Unaudited binaries, no client data.
 
 ## Community projects
 
-Descriptions read on 28 and 29 Dec 2026. Not tested here unless this page says so.
+Descriptions read between 28 and 30 Dec 2026. Not tested here unless this page says so.
 
 **Which Blood?** Version 0.0.28 refuses every project pinned to anything older
 than 0.0.26. To build a pinned project, install the version its entry names. The
@@ -101,6 +101,13 @@ projects by ngmisl follow the latest Blood, and their tests passed here with 0.0
   Linux. The window is Blood, the C library libarchive reads the archives. No
   passwords, and the Windows download isn't signed. By its own README not yet
   tried on Windows 11 or a real Linux desktop. Made with Blood 0.0.25, not pinned. MIT.
+- [Bloodstone](https://github.com/Psycarlo/bloodstone) by Psycarlo -
+  Nostr relay for teams. Only members can read and write, unless you open it.
+  Can also store the members' pictures and videos, and takes over settings and
+  backups from the relay Haven. In its own benchmark faster than strfry,
+  nostr-rs-relay and Haven at most tasks. Needs the C library libsecp256k1,
+  and a proxy for TLS. An experiment by its own README, not audited: keep
+  backups. Made with Blood 0.0.26. MIT.
 - [cordn-connector](https://github.com/ngmisl/cordn-connector) by ngmisl -
   Bot that posts GitHub repository updates to a Cordn chat, this list's
   updates included. Git and the official Cordn client do the network and
