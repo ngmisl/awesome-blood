@@ -22,7 +22,7 @@ Revisit trigger met: compiler, stdlib and language reference are public, and a f
 
 ## Risks
 - Claims unaudited, benchmark hardware M5 Max, warm medians, losses exist.
-- Single vendor, API will move. 0.0.26 refuses projects pinned to any older version.
+- Single vendor, API will move. 0.0.27 refuses projects pinned to anything older than 0.0.26.
 - 0.0.21 and 0.0.22 could miscompile some loops, fixed in 0.0.23. Rebuild what they built.
 - Drop-in parity gaps: encodings, PCRE scope, niche flags.
 
