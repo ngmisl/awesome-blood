@@ -94,8 +94,10 @@ projects by ngmisl follow the latest Blood, and their tests passed here with 0.0
   Reads the text in scans, photos of paper and screenshots, in English and
   Arabic. One program with Tesseract's trained models built in, the rest is
   Blood. Marks doubtful words. On 100 real scans level with Tesseract 5.3.4
-  (96.9% and 97.0% of the words), on 100 invented office pages ahead (98.2% and
-  85.5%). Real Arabic scans and phone photos not tested, no handwriting. MITNC.
+  (both 97.0% of the words), on 100 invented office pages ahead (98.2% and
+  85.5%). Also reads numbers in Arabic digits next to Arabic words: 85.8% of
+  1,157 on 60 invented pictures exactly right, 1.4% wrong without a mark. Real
+  Arabic scans and phone photos not tested, no handwriting. MITNC.
 - [blood-pdf](https://github.com/ngmisl/blood-pdf) by ngmisl -
   Reads PDFs for language models: first a map of the file, then a word search,
   then only the pages needed, as clean text. Leaves out text that a person would
