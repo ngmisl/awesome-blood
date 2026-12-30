@@ -72,11 +72,17 @@ projects by ngmisl follow the latest Blood, and their tests passed here with 0.0
   the page is Blood compiled to WebAssembly. Its Rust original gave the same
   numbers to the last bit on 246 graphs. The page runs faster settings and can
   end on a slightly longer way. MITNC.
+- [blood-ocr](https://github.com/ngmisl/blood-ocr) by ngmisl -
+  Reads the text in scans, photos of paper and screenshots, in English and
+  Arabic. One program with Tesseract's trained models built in, the rest is
+  Blood. Marks doubtful words. On 100 real scans level with Tesseract 5.3.4
+  (96.9% and 97.0% of the words), on 100 invented office pages ahead (98.2% and
+  85.5%). Real Arabic scans and phone photos not tested, no handwriting. MITNC.
 - [blood-pdf](https://github.com/ngmisl/blood-pdf) by ngmisl -
   Reads PDFs for language models: first a map of the file, then a word search,
   then only the pages needed, as clean text. Leaves out text that a person would
   not see, and shows it on request. On 308 manuals it found 99.9% of the words
-  that pdftotext finds. No scans, no encrypted files. MITNC.
+  that pdftotext finds. Reads scans too, with blood-ocr. No encrypted files. MITNC.
 - [BloodRawr](https://github.com/Ennyw/bloodrawr) by Ennyw -
   Archive manager in a native window, and a joke about free trials that never
   end. Opens RAR, 7z, ZIP and TAR, makes ZIPs. 1.4 MB on Windows, 3.6 MB on
