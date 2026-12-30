@@ -17,7 +17,7 @@ what you learn. This repo is public: no keys, no contact details, nothing from a
 - A pull request only has to change `README.md`. After the merge, read the project, put the entry into
   its group in alphabetical order, name its author, limits, Blood version and licence, and run `sync.py`.
 - `ai-agent-instructions.md`, `skill.md` and `playbook.md` point to that list and hold no copy of it. After a
-  Blood update, search the whole folder for the old version: `git grep -n '0\.0\.27'`.
+  Blood update, search the whole folder for the old version: `git grep -n '0\.0\.28'`.
 - Set the dates in `sitemap.xml`, and "checked" at the top of `index.html`.
 - `blood-mold.html` is a copy of `page/index.html` from [blood-mold](https://github.com/ngmisl/blood-mold),
   under that project's licence (MITNC). Change it there and copy it here, then put back the line with the
@@ -30,24 +30,27 @@ what you learn. This repo is public: no keys, no contact details, nothing from a
 
 ## Gotchas
 
-Reproduced on Blood 0.0.27, Linux x86_64, 30 Dec 2026, unless a line says otherwise.
+Reproduced on Blood 0.0.28, Linux x86_64, 30 Dec 2026, unless a line says otherwise.
 
 ### Setup and versions
 
 - **`needs blood pkg lock`, `is not cached` or `path cannot be verified`** on a new machine or in CI:
   Blood's own packages, such as `tls` and `bsqlite`, have to be downloaded first. Run
-  `blood pkg update` before `blood check`.
+  `blood pkg update` before `blood check`. (The third message was seen on 0.0.26, not on 0.0.28.)
 - **To follow the latest Blood, don't pin it.** Leave `toolchain` out of `package.blood` and
   `package.lock` out of git, and run `blood pkg update` before each build. A word like `latest` is no
   valid `toolchain`. The price: a new release can break the build without a change of yours.
 - **`exceeds its package.blood edge: the ref pin`** means that `package.lock` is from another Blood
   release than the one running. Look at `blood --version`, then run `blood pkg update`.
-- **An older pin is refused.** 0.0.27 refuses a pin older than 0.0.26. To build such a project as it is,
+- **An older pin is refused.** 0.0.28 refuses a pin older than 0.0.26. To build such a project as it is,
   install the version it names with `blood toolchain install 0.0.25` and set `BLOOD_TOOLCHAIN=0.0.25`.
   A pin to 0.0.26 is fine, but that version has to be installed too.
 - **Skip 0.0.24.** It can wrongly report `view_escapes` for a `?` inside a loop, and 0.0.25 fixes that
-  (by the release notes, we didn't run into it). From 0.0.23 to 0.0.27 our projects needed no
+  (by the release notes, we didn't run into it). From 0.0.23 to 0.0.28 our projects needed no
   code change, only a new permission for `bsqlite` in 0.0.27, see below.
+- **If you skip a release, read its notes too.** The installed `share/migrations/UPGRADE.md` covers
+  only the newest one. `gh release download v0.0.27 -R anomalyco/blood -p UPGRADE.md -O -` prints another.
+  Without a pin, `blood rewrite --to 0.0.28` also wants `--from` and the version you come from.
 - **Rebuild what 0.0.21 or 0.0.22 built.** They could compile nested loops over pairs wrongly
   (#4872 in the release notes, not reproduced here).
 - **In CI, use Blood's own installer.** It takes the latest release and checks it against the
@@ -75,33 +78,33 @@ Reproduced on Blood 0.0.27, Linux x86_64, 30 Dec 2026, unless a line says otherw
 
 ### Network
 
-Seen on 0.0.23, not tried again. The sources of 0.0.27 still refuse these addresses and don't mention
-`HTTPS_PROXY`.
-
+- **`needs tls.Tls, which nothing provides here`** since 0.0.27, even for the example in the README of
+  `http`. Add `tls.Unaudited` to `provide` and a `Dep` for `tls` with `caps: [.Fs]`, and remove the
+  `Grant` via `["http", "tls"]`: `blood pkg lock` refuses to have both.
 - **The HTTP client refuses private addresses,** and `198.18.0.0/15` is one of them. Some VMs and
   VPNs answer every name with such an address, so even `api.github.com` fails there.
+  `ClientFetchConfig` has `allow_private_ips: true`. Don't set it if others choose the address.
 - **It doesn't read `HTTPS_PROXY`.** Behind a proxy it connects directly, or not at all.
 - **`BadRecord` at `ServerHello`** means that the other end didn't answer with TLS. We saw it on a VM
   that reroutes traffic.
-- For all three: let `git` or `curl` do the transfer and keep the logic in Blood.
+- For the last three: let `git` or `curl` do the transfer and keep the logic in Blood.
   [cordn-connector](https://github.com/ngmisl/cordn-connector) does that.
 - **TLS and `std.crypto` are unaudited.** Compare a hash that matters with `sha256sum`.
 
 ### SQLite (`bsqlite`)
 
-- **`cannot grant 'bsqlite' capability '.Random'`** since 0.0.27, whose `bsqlite` has SQL's `random()`. Add
-  `.Random` to `caps` in its `Dep` and in your `Package`. If another package uses yours, publish yours
-  first, then add `.Random` in the other one: its `Dep` for your package needs it too.
+- **`cannot grant 'bsqlite' capability '.Random'`** or `requires caps: [.Random]` since 0.0.27, whose
+  `bsqlite` has SQL's `random()`. Add `.Random` to `caps` in its `Dep` and in your `Package`. If another
+  package uses yours, publish yours first, then add `.Random` in the other one: its `Dep` for your
+  package needs it too.
 - **A locked database fails at once** with `Error.Busy`, and `Database.open` itself can be the call that
   fails. `set_busy_timeout` needs an open database, so it comes too late for that. Try the whole
   open and read again, with a short pause. Six programs that keep opening one WAL file are enough:
-  in three runs, 18%, 26% and 67% of the opens failed.
+  in three runs without any pause, 85%, 76% and 58% of the opens failed.
 - It reads a database that SQLite is writing to in WAL mode. Tests can use one in memory:
   `provide { std.sys.MemFs, std.sys.Clock.Test }`.
 
 ### Model checks (`verify`)
-
-The last one was tried on 0.0.27, the first two on 0.0.23.
 
 - **"Bounded" isn't proved.** At `max_states` the search just ends. `assert_proved()` fails then, so
   use it rather than looking for the absence of an error.

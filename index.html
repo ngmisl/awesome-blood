@@ -39,7 +39,7 @@ code{background:#263238;color:#fff8ec;padding:2px 6px}footer{margin-top:48px;pad
 <p><strong>Blood is live. Pre-alpha, experiments and policy cores, no production.</strong></p>
 <nav aria-label="On this page"><ul class="toc"><li><a href="#tools-from-the-blood-team">Official tools</a></li><li><a href="#apps">Apps</a></li><li><a href="#libraries-and-runtimes">Libraries</a></li><li><a href="#developer-tools">Developer tools</a></li><li><a href="#before-you-rely-on-it">Limits</a></li><li><a href="https://github.com/ngmisl/awesome-blood#contributing">Add your project</a></li></ul></nav></section>
 <!-- list:start. sync.py writes this part from README.md -->
-<div class="warn"><strong>Status.</strong> The compiler, stdlib, packages, apps and skills are public in anomalyco/blood (dev branch, MIT). Blood 0.0.27 is installed and tested here, checked 30 Dec 2026. Pre-alpha: no back-compat before 1.0, crypto and TLS unaudited, do not use it in production. More under <a href="#before-you-rely-on-it">Before you rely on it</a>.</div>
+<div class="warn"><strong>Status.</strong> The compiler, stdlib, packages, apps and skills are public in anomalyco/blood (dev branch, MIT). Blood 0.0.28 is installed and tested here, checked 30 Dec 2026. Pre-alpha: no back-compat before 1.0, crypto and TLS unaudited, do not use it in production. More under <a href="#before-you-rely-on-it">Before you rely on it</a>.</div>
 <h2 id="official">Official</h2>
 <div class="grid">
 <article class="card"><h3><a href="https://blood-lang.org/">blood-lang.org</a></h3><p>Site, tools and benchmarks.</p></article>
@@ -57,7 +57,7 @@ code{background:#263238;color:#fff8ec;padding:2px 6px}footer{margin-top:48px;pad
 </div>
 <h2 id="community-projects">Community projects</h2>
 <p>Descriptions read on 28 and 29 Dec 2026. Not tested here unless this page says so.</p>
-<p><strong>Which Blood?</strong> Version 0.0.27 refuses every project pinned to anything older than 0.0.26. To build a pinned project, install the version its entry names. The projects by ngmisl follow the latest Blood, and their tests passed here with 0.0.27.</p>
+<p><strong>Which Blood?</strong> Version 0.0.28 refuses every project pinned to anything older than 0.0.26. To build a pinned project, install the version its entry names. The projects by ngmisl follow the latest Blood, and their tests passed here with 0.0.28.</p>
 <h3 id="apps">Apps</h3>
 <div class="grid">
 <article class="card"><h4><a href="https://github.com/context-dot-dev/blood-browser">blood-browser</a></h4><p class="by">by Context.dev</p><p>Headless browser for scraping and automation: HTML, Markdown, screenshots and PDFs. Works with Playwright, Puppeteer, Selenium and MCP. Vendor claims: one 26 MB file, 3.8x faster and 34x less memory than headless Chromium on a 933-page crawl, 71% of the web platform's script tests pass. No security audit, and its worker processes are not a sandbox. Pinned to Blood 0.0.21. MIT.</p></article>
@@ -97,8 +97,8 @@ code{background:#263238;color:#fff8ec;padding:2px 6px}footer{margin-top:48px;pad
 <p>Fine for experiments and policy cores. No production and no client data.</p>
 <ul>
 <li><strong>Vendor claims stay vendor claims</strong> until somebody repeats them.</li>
-<li><strong>"Zero unsafe" is only true for the five tools' own code</strong> in 0.0.27, by text search, not by audit. <code>std.Unsafe</code> exists, and std, the compiler and local <code>ffi</code> packages can use it. Downloaded packages can't.</li>
-<li><strong>The ownership checker still accepts some unsafe programs</strong>, says Blood's own <a href="https://github.com/anomalyco/blood/blob/v0.0.27/.github/SECURITY.md">security policy</a>.</li>
+<li><strong>"Zero unsafe" is only true for the five tools' own code</strong> in 0.0.28, by text search, not by audit. <code>std.Unsafe</code> exists, and std, the compiler and local <code>ffi</code> packages can use it. Downloaded packages can't.</li>
+<li><strong>The ownership checker still accepts some unsafe programs</strong>, says Blood's own <a href="https://github.com/anomalyco/blood/blob/v0.0.28/.github/SECURITY.md">security policy</a>.</li>
 <li><strong>Crypto and TLS are unaudited.</strong></li>
 <li><strong>Ensures are runtime traps, not proofs.</strong> Refinement types do prove bounds at compile time.</li>
 <li><strong>The tools run on</strong> macOS arm64, Linux x86_64 and arm64 with glibc 2.34+, and Windows x86_64.</li>
