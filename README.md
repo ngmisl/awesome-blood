@@ -70,7 +70,7 @@ current ones are unproven. Unaudited binaries, no client data.
 
 ## Community projects
 
-Descriptions read between 28 and 30 Dec 2026. Not tested here unless this page says so.
+Descriptions read between 28 and 31 Dec 2026. Not tested here unless this page says so.
 
 **Which Blood?** Version 0.0.28 refuses every project pinned to anything older
 than 0.0.26. To build a pinned project, install the version its entry names. The
@@ -153,6 +153,12 @@ projects by ngmisl follow the latest Blood, and their tests passed here with 0.0
   Email for Blood apps through 15 providers or your own SMTP server, and a
   test outbox in memory. By its own README, only Resend was tried with a real
   account. TLS 1.3 only, unaudited. Tested by its author on Blood 0.0.25. MIT.
+- [blood-mssql](https://github.com/culpritsql/blood-mssql) by culpritsql -
+  Driver for Microsoft SQL Server: queries, streamed results, stored procedures,
+  transactions and bulk loading. Encrypted connections only (TDS 8.0 with TLS 1.3),
+  so on Linux it needs SQL Server 2025. Uses Blood's unaudited TLS. A preview for
+  development and evaluation, by its own README. All 893 offline tests pass here,
+  not tried here with a real SQL Server. Pinned to Blood 0.0.28. MIT.
 - [blu](https://github.com/cortesi/blu) by cortesi -
   Luau, the scripting language, embedded in Blood: type checker, bytecode
   compiler and virtual machine, native or in the browser.

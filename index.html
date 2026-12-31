@@ -33,7 +33,7 @@ code{background:#263238;color:#fff8ec;padding:2px 6px}footer{margin-top:48px;pad
 .chat{position:fixed;right:max(20px,env(safe-area-inset-right));bottom:calc(20px + env(safe-area-inset-bottom));z-index:1;background:#7a1f2b;color:#fff8ec;border:3px solid #263238;box-shadow:5px 5px 0 #263238;padding:12px 18px;font-family:ui-monospace,Menlo,monospace;font-weight:700;text-decoration:none}
 .chat:hover{background:#5e1620}.chat:focus-visible{outline:3px solid #ffd166;outline-offset:3px}@media print{.chat{display:none}}
 </style></head><body><main class="wrap">
-<section class="hero"><div class="mono">Curated list / checked 30 Dec 2026</div><nav class="mono" aria-label="Site"><a href="skill.md">Skill</a> / <a href="playbook.md">Playbook</a> / <a href="llms.txt">llms.txt</a> / <a href="index.md">Markdown</a></nav><h1>Awesome<br>Blood</h1>
+<section class="hero"><div class="mono">Curated list / checked 31 Dec 2026</div><nav class="mono" aria-label="Site"><a href="skill.md">Skill</a> / <a href="playbook.md">Playbook</a> / <a href="llms.txt">llms.txt</a> / <a href="index.md">Markdown</a></nav><h1>Awesome<br>Blood</h1>
 <div class="pixel" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
 <p>Resources for <a href="https://blood-lang.org/">Blood</a>, a memory-safe, pre-alpha systems language with refinement types, typed effects and no garbage collector.</p>
 <p><strong>Blood is live. Pre-alpha, experiments and policy cores, no production.</strong></p>
@@ -56,7 +56,7 @@ code{background:#263238;color:#fff8ec;padding:2px 6px}footer{margin-top:48px;pad
 <article class="card"><h3><a href="https://blood-lang.org/bawk">bawk</a></h3><p>Runs awk programs, like gawk and mawk. Vendor claim: 3.04x faster than the fastest rival. Here, 0.1.1: same output on POSIX programs, 1.6-4.2x faster than mawk. No GNU extensions, gensub fails.</p></article>
 </div>
 <h2 id="community-projects">Community projects</h2>
-<p>Descriptions read between 28 and 30 Dec 2026. Not tested here unless this page says so.</p>
+<p>Descriptions read between 28 and 31 Dec 2026. Not tested here unless this page says so.</p>
 <p><strong>Which Blood?</strong> Version 0.0.28 refuses every project pinned to anything older than 0.0.26. To build a pinned project, install the version its entry names. The projects by ngmisl follow the latest Blood, and their tests passed here with 0.0.28.</p>
 <h3 id="apps">Apps</h3>
 <div class="grid">
@@ -75,6 +75,7 @@ code{background:#263238;color:#fff8ec;padding:2px 6px}footer{margin-top:48px;pad
 <article class="card"><h4><a href="https://github.com/yuseferi/blood-contrib">blood-contrib</a></h4><p class="by">by yuseferi</p><p>Community packages in one repository that takes pull requests. Two so far: a Dockerfile reader, and INI files. Pinned to Blood 0.0.23. MIT.</p></article>
 <article class="card"><h4><a href="https://github.com/Zul-Qarnain/blood-instructor">blood-instructor</a></h4><p class="by">by Zul-Qarnain</p><p>Gets clean data out of a language model: you describe the fields, it checks the JSON reply and asks again with the exact errors. For OpenAI-compatible servers. By its own change log not yet tried with a live model. Version 0.3.1, 47 offline tests. Pinned to Blood 0.0.26. MIT. <a href="https://blood.supply/registry/#/zul-qarnain/instructor">Registry page</a>. <strong>Disclaimer:</strong> that registry is an outside service, not an official part of Blood. We don't use it and haven't checked it. Use it at your own risk.</p></article>
 <article class="card"><h4><a href="https://github.com/simciudev/blood-mail">blood-mail</a></h4><p class="by">by simciudev</p><p>Email for Blood apps through 15 providers or your own SMTP server, and a test outbox in memory. By its own README, only Resend was tried with a real account. TLS 1.3 only, unaudited. Tested by its author on Blood 0.0.25. MIT.</p></article>
+<article class="card"><h4><a href="https://github.com/culpritsql/blood-mssql">blood-mssql</a></h4><p class="by">by culpritsql</p><p>Driver for Microsoft SQL Server: queries, streamed results, stored procedures, transactions and bulk loading. Encrypted connections only (TDS 8.0 with TLS 1.3), so on Linux it needs SQL Server 2025. Uses Blood's unaudited TLS. A preview for development and evaluation, by its own README. All 893 offline tests pass here, not tried here with a real SQL Server. Pinned to Blood 0.0.28. MIT.</p></article>
 <article class="card"><h4><a href="https://github.com/cortesi/blu">blu</a></h4><p class="by">by cortesi</p><p>Luau, the scripting language, embedded in Blood: type checker, bytecode compiler and virtual machine, native or in the browser. <a href="https://cortesi.github.io/blu/">Playground</a>. Experimental, no class declarations yet. Pinned to Blood 0.0.20. MIT.</p></article>
 </div>
 <h3 id="developer-tools">Developer tools</h3>
