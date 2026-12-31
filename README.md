@@ -1,9 +1,9 @@
 # Awesome Blood
 
 [![Latest Blood version](https://img.shields.io/github/v/tag/anomalyco/blood?filter=v*&sort=semver&label=latest%20Blood&color=7a1f2b)](https://github.com/anomalyco/blood/releases)
-[![Tested with Blood 0.0.28](https://img.shields.io/badge/tested%20with-Blood%200.0.28-2a9d8f)](https://github.com/ngmisl/llm-honeypot/actions)
+[![Tested with Blood 0.0.29](https://img.shields.io/badge/tested%20with-Blood%200.0.29-2a9d8f)](https://github.com/ngmisl/llm-honeypot/actions)
 [![Status: pre-alpha](https://img.shields.io/badge/status-pre--alpha-orange)](#before-you-rely-on-it)
-[![Crypto and TLS: unaudited](https://img.shields.io/badge/crypto%20%26%20TLS-unaudited-red)](https://github.com/anomalyco/blood/blob/v0.0.28/.github/SECURITY.md)
+[![Crypto and TLS: unaudited](https://img.shields.io/badge/crypto%20%26%20TLS-unaudited-red)](https://github.com/anomalyco/blood/blob/v0.0.29/.github/SECURITY.md)
 [![Site](https://img.shields.io/website?url=https%3A%2F%2Fngmisl.github.io%2Fawesome-blood%2F&label=site&up_message=live&down_message=down)](https://ngmisl.github.io/awesome-blood/)
 [![List last updated](https://img.shields.io/github/last-commit/ngmisl/awesome-blood?label=list%20updated)](https://github.com/ngmisl/awesome-blood/commits/master)
 [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
@@ -25,8 +25,8 @@ value semantics, no garbage collector, native and wasm targets.
 <!-- list:start. sync.py copies this part to index.html, index.md and llms.txt -->
 
 **Status.** The compiler, stdlib, packages, apps and skills are public in
-anomalyco/blood (dev branch, MIT). Blood 0.0.28 is installed and tested here,
-checked 30 Dec 2026. Pre-alpha: no back-compat before 1.0, crypto and TLS
+anomalyco/blood (dev branch, MIT). Blood 0.0.29 is installed and tested here,
+checked 31 Dec 2026. Pre-alpha: no back-compat before 1.0, crypto and TLS
 unaudited, do not use it in production. More under
 [Before you rely on it](#before-you-rely-on-it).
 
@@ -72,9 +72,9 @@ current ones are unproven. Unaudited binaries, no client data.
 
 Descriptions read between 28 and 31 Dec 2026. Not tested here unless this page says so.
 
-**Which Blood?** Version 0.0.28 refuses every project pinned to anything older
-than 0.0.26. To build a pinned project, install the version its entry names. The
-projects by ngmisl follow the latest Blood, and their tests passed here with 0.0.28.
+**Which Blood?** Version 0.0.29 refuses every project pinned to an older version,
+even to 0.0.28. To build a pinned project, install the version its entry names. The
+projects by ngmisl follow the latest Blood, and their tests passed here with 0.0.29.
 
 ### Apps
 
@@ -243,11 +243,11 @@ The tools by yuseferi are new, pinned to Blood 0.0.22, and MIT.
 Fine for experiments and policy cores. No production and no client data.
 
 - **Vendor claims stay vendor claims** until somebody repeats them.
-- **"Zero unsafe" is only true for the five tools' own code** in 0.0.28, by text
+- **"Zero unsafe" is only true for the five tools' own code** in 0.0.29, by text
   search, not by audit. `std.Unsafe` exists, and std, the compiler and local
   `ffi` packages can use it. Downloaded packages can't.
 - **The ownership checker still accepts some unsafe programs**, says Blood's own
-  [security policy](https://github.com/anomalyco/blood/blob/v0.0.28/.github/SECURITY.md).
+  [security policy](https://github.com/anomalyco/blood/blob/v0.0.29/.github/SECURITY.md).
 - **Crypto and TLS are unaudited.**
 - **Ensures are runtime traps, not proofs.** Refinement types do prove bounds at
   compile time.
