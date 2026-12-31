@@ -24,16 +24,18 @@
 *{box-sizing:border-box}body{margin:0;background:#fff8ec;color:#263238;font-family:Georgia,serif;line-height:1.55}
 .wrap{max-width:980px;margin:auto;padding:28px 20px 64px}.mono{font-family:ui-monospace,Menlo,monospace;letter-spacing:.08em;text-transform:uppercase;font-size:12px}
 h1{font-size:clamp(44px,8vw,84px);line-height:.95;margin:12px 0}h2{font-size:32px;margin:48px 0 14px}h3{font-size:24px;margin:30px 0 12px}[id]{scroll-margin-top:16px}a{color:#7a1f2b}
-.hero{border:3px solid #263238;background:#ffe9ec;box-shadow:8px 8px 0 #263238;padding:28px}
+.hero{border:3px solid #263238;background:#ffe9ec;box-shadow:8px 8px 0 #263238;padding:28px;position:relative}
 .warn{background:#fff3b0;border:3px solid #263238;padding:16px;margin:22px 0;box-shadow:5px 5px 0 #263238}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
 .card{border:3px solid #263238;padding:18px;box-shadow:5px 5px 0 #263238}.card:nth-child(6n+1){background:#d8f3dc}.card:nth-child(6n+2){background:#caf0f8}.card:nth-child(6n+3){background:#ffe5ec}.card:nth-child(6n+4){background:#e7c6ff}.card:nth-child(6n+5){background:#ffecd1}.card:nth-child(6n){background:#d9ed92}
 .card h3,.card h4{font-size:20px;line-height:1.2;margin:0}.card p{margin:10px 0 0;overflow-wrap:anywhere}.card .by{font:12px ui-monospace,Menlo,monospace;margin-top:4px}.toc{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0;padding:0;list-style:none}.toc a{display:block;background:#fff8ec;border:2px solid #263238;padding:6px 10px;font-weight:700;text-decoration:none}.toc a:hover{background:#ffd166}.pixel{display:grid;grid-template-columns:repeat(8,12px);gap:2px;margin:18px 0}.pixel i{width:12px;height:12px;background:#263238}.pixel i:nth-child(3n){background:#ef476f}.pixel i:nth-child(4n){background:#06d6a0}.pixel i:nth-child(5n){background:#ffd166}
 code{background:#263238;color:#fff8ec;padding:2px 6px}footer{margin-top:48px;padding-bottom:56px}
 .chat{position:fixed;right:max(20px,env(safe-area-inset-right));bottom:calc(20px + env(safe-area-inset-bottom));z-index:1;background:#7a1f2b;color:#fff8ec;border:3px solid #263238;box-shadow:5px 5px 0 #263238;padding:12px 18px;font-family:ui-monospace,Menlo,monospace;font-weight:700;text-decoration:none}
-.chat:hover{background:#5e1620}.chat:focus-visible{outline:3px solid #ffd166;outline-offset:3px}@media print{.chat{display:none}}
+.chat:hover{background:#5e1620}.chat:focus-visible{outline:3px solid #ffd166;outline-offset:3px}@media print{.chat,.star{display:none}}
+.star{position:absolute;top:0;right:0;background:#ffd166;color:#263238;border:solid #263238;border-width:0 0 3px 3px;padding:10px 16px;font:700 14px/1.6 ui-monospace,Menlo,monospace;text-decoration:none}
+.star:hover{background:#ffc233}.star:focus-visible{outline:3px solid #7a1f2b;outline-offset:-6px}@media(max-width:600px){.hero{padding-top:64px}}
 </style></head><body><main class="wrap">
-<section class="hero"><div class="mono">Curated list / checked 31 Dec 2026</div><nav class="mono" aria-label="Site"><a href="skill.md">Skill</a> / <a href="playbook.md">Playbook</a> / <a href="llms.txt">llms.txt</a> / <a href="index.md">Markdown</a></nav><h1>Awesome<br>Blood</h1>
+<section class="hero"><a class="star" href="https://github.com/ngmisl/awesome-blood" target="_blank" rel="noopener"><span aria-hidden="true">★ </span>Star on GitHub</a><div class="mono">Curated list / checked 31 Dec 2026</div><nav class="mono" aria-label="Site"><a href="skill.md">Skill</a> / <a href="playbook.md">Playbook</a> / <a href="llms.txt">llms.txt</a> / <a href="index.md">Markdown</a></nav><h1>Awesome<br>Blood</h1>
 <div class="pixel" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
 <p>Resources for <a href="https://blood-lang.org/">Blood</a>, a memory-safe, pre-alpha systems language with refinement types, typed effects and no garbage collector.</p>
 <p><strong>Blood is live. Pre-alpha, experiments and policy cores, no production.</strong></p>
