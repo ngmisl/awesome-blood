@@ -132,6 +132,11 @@ projects by ngmisl follow the latest Blood, and their tests passed here with 0.0
   Bot that posts GitHub repository updates to a Cordn chat, this list's
   updates included. Git and the official Cordn client do the network and
   encryption work, Blood does the logic. In use since 26 Dec 2026. MITNC.
+- [Drip](https://github.com/kriai/drip) by kriai -
+  Push-to-talk dictation for the Mac: hold a key, speak, and the words are typed
+  at the cursor. Speech recognition runs on the Mac, through the separate
+  blood-stt program. Must be built from source, Apple silicon only.
+  Blood 0.0.28. MIT.
 - [KiCad Blood](https://github.com/BackplaneWorks/kicad-blood) by BackplaneWorks -
   Port of KiCad's board and schematic engine from C++, with a desktop editor in
   Rust. Opens and saves KiCad 10 files, runs ERC and DRC, exports fabrication
