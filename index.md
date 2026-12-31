@@ -74,12 +74,14 @@ projects by ngmisl follow the latest Blood, and their tests passed here with 0.0
   end on a slightly longer way. MITNC.
 - [blood-ocr](https://github.com/ngmisl/blood-ocr) by ngmisl -
   Reads the text in scans, photos of paper and screenshots, in English and
-  Arabic. One program with Tesseract's trained models built in, the rest is
-  Blood. Marks doubtful words. On 100 real scans level with Tesseract 5.3.4
-  (both 97.0% of the words), on 100 invented office pages ahead (98.2% and
-  85.5%). Also reads numbers in Arabic digits next to Arabic words: 85.8% of
-  1,157 on 60 invented pictures exactly right, 1.4% wrong without a mark. Real
-  Arabic scans and phone photos not tested, no handwriting. MITNC.
+  Arabic. One program with Tesseract's trained models built in, the Arabic one
+  trained further, the rest is Blood. Marks doubtful words. On 100 real English
+  scans level with Tesseract 5.3.4 (97.1% and 97.0% of the words), on 100 invented
+  office pages ahead (98.7% and 85.5%). Arabic words missed on 120 invented
+  pictures: 1.8% in five everyday typefaces, most used in training, and 5.2% in
+  five that it had never seen (Tesseract 11.4% and 18.5%). Numbers in Arabic digits
+  next to Arabic words: 86.0% of 1,157 exactly right, 1.6% wrong without a mark.
+  Real Arabic scans and phone photos not tested, no handwriting. MITNC.
 - [blood-pdf](https://github.com/ngmisl/blood-pdf) by ngmisl -
   Reads PDFs for language models: first a map of the file, then a word search,
   then only the pages needed, as clean text. Leaves out text that a person would
