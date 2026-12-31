@@ -87,6 +87,12 @@ projects by ngmisl follow the latest Blood, and their tests passed here with 0.0
   then only the pages needed, as clean text. Leaves out text that a person would
   not see, and shows it on request. On 308 manuals it found 99.9% of the words
   that pdftotext finds. Reads scans too, with blood-ocr. No encrypted files. MITNC.
+- [blood-pow](https://github.com/ngmisl/blood-pow) by ngmisl -
+  Puts an email address on a public page so that reading it takes work: the
+  address is encrypted, and the answer to a proof of work is the key. No server.
+  For the browser as WebAssembly, 74 KB. With 2 million tries about half a second in
+  Chromium on a cloud computer, phones not measured. Stops bots that only read the
+  page, not those that run it. MITNC.
 - [BloodRawr](https://github.com/Ennyw/bloodrawr) by Ennyw -
   Archive manager in a native window, and a joke about free trials that never
   end. Opens RAR, 7z, ZIP, TAR, ISO and more, makes ZIPs. 1.6 MB on Windows,
