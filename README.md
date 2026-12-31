@@ -111,6 +111,15 @@ projects by ngmisl follow the latest Blood, and their tests passed here with 0.0
   For the browser as WebAssembly, 74 KB. With 2 million tries about half a second in
   Chromium on a cloud computer, phones not measured. Stops bots that only read the
   page, not those that run it. MITNC.
+- [blood-stt](https://github.com/forktheseguys/blood-stt) by forktheseguys -
+  Turns speech into text on your own computer: one program that runs the models
+  TinyASR, Cohere Transcribe, Parakeet, Whisper and Canary, for whole recordings or
+  while you speak. No network code. You download the models yourself, 30 to 740 MB
+  each, with their own licences. Its own benchmark, on one Linux server without a
+  graphics card: a minute of speech in 0.5 s with TinyASR (9.0% of English words
+  wrong) and 1.6 s with Cohere (4.5%). Mistakes counted only in English, French and
+  Spanish, with clean voices. Measured on a single Mac, and on Windows only tried
+  under Wine. Builds here with Blood 0.0.28, not run here. Apache-2.0.
 - [BloodRawr](https://github.com/Ennyw/bloodrawr) by Ennyw -
   Archive manager in a native window, and a joke about free trials that never
   end. Opens RAR, 7z, ZIP, TAR, ISO and more, makes ZIPs. 1.6 MB on Windows,
