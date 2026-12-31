@@ -102,6 +102,15 @@ projects by ngmisl follow the latest Blood, and their tests passed here with 0.0
   wrong) and 1.6 s with Cohere (4.5%). Mistakes counted only in English, French and
   Spanish, with clean voices. Measured on a single Mac, and on Windows only tried
   under Wine. Builds here with Blood 0.0.28, not run here. Apache-2.0.
+- [BloodBank](https://github.com/ngmisl/bloodbank) by ngmisl -
+  AI agent for the terminal. Works with a ChatGPT or Claude plan, through the
+  makers' own programs, or with a key for OpenAI, Anthropic, NanoGPT and similar
+  services. The commands it runs are locked into a sandbox: they see the project
+  but none of your other files, and have no internet until you allow it. Shortens
+  long output to save tokens. Carries tools of the Blood team, blood-pdf, blood-ocr
+  and the playbook of this list. So far tested only against a stand-in service, not
+  with a real plan, key or model. 60 ways out of the sandbox were tried and none
+  worked: a test, not a proof, and no audit. Linux only. MITNC.
 - [BloodRawr](https://github.com/Ennyw/bloodrawr) by Ennyw -
   Archive manager in a native window, and a joke about free trials that never
   end. Opens RAR, 7z, ZIP, TAR, ISO and more, makes ZIPs. 1.6 MB on Windows,
