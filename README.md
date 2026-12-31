@@ -153,6 +153,9 @@ projects by ngmisl follow the latest Blood, and their tests passed here with 0.0
   Email for Blood apps through 15 providers or your own SMTP server, and a
   test outbox in memory. By its own README, only Resend was tried with a real
   account. TLS 1.3 only, unaudited. Tested by its author on Blood 0.0.25. MIT.
+- [blood-mssql](https://github.com/culpritsql/blood-mssql) by culpritsql -
+  Streams SQL Server query results and bulk-loads rows. TDS 8.0 only,
+  using Blood’s unaudited TLS. Pinned to Blood 0.0.28. MIT.
 - [blu](https://github.com/cortesi/blu) by cortesi -
   Luau, the scripting language, embedded in Blood: type checker, bytecode
   compiler and virtual machine, native or in the browser.
