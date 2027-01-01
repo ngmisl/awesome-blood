@@ -148,6 +148,11 @@ projects by ngmisl follow the latest Blood, and their tests passed here with 0.0
   nostr-rs-relay and Haven at most tasks. Needs the C library libsecp256k1,
   and a proxy for TLS. An experiment by its own README, not audited: keep
   backups. Made with Blood 0.0.26. MIT.
+- [BloodyPDF](https://github.com/warp143-cyber/bloodypdf) by warp143 -
+  Local-first PDF toolkit with a desktop app, CLI and reusable library. Combine
+  images and PDFs, target upload limits, fill and flatten forms, number pages
+  and digitally sign documents. Source only, with limited form support and an
+  optional Python provider for security features. Blood 0.0.30. MITNC-1.0.
 - [Cadaver](https://github.com/Archee-Studio/cadaver) by Archee-Studio -
   Headless CAD program for the command line: reads, edits and converts DWG and
   DXF drawings and renders them to PNG, SVG and PDF. A port of the Rust library
