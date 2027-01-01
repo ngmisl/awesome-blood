@@ -35,13 +35,13 @@ code{background:#263238;color:#fff8ec;padding:2px 6px}footer{margin-top:48px;pad
 .star{position:absolute;top:0;right:0;background:#ffd166;color:#263238;border:solid #263238;border-width:0 0 3px 3px;padding:10px 16px;font:700 14px/1.6 ui-monospace,Menlo,monospace;text-decoration:none}
 .star:hover{background:#ffc233}.star:focus-visible{outline:3px solid #7a1f2b;outline-offset:-6px}@media(max-width:600px){.hero{padding-top:64px}}
 </style></head><body><main class="wrap">
-<section class="hero"><a class="star" href="https://github.com/ngmisl/awesome-blood" target="_blank" rel="noopener"><span aria-hidden="true">★ </span>Star on GitHub</a><div class="mono">Curated list / checked 31 Dec 2026</div><nav class="mono" aria-label="Site"><a href="skill.md">Skill</a> / <a href="playbook.md">Playbook</a> / <a href="llms.txt">llms.txt</a> / <a href="index.md">Markdown</a></nav><h1>Awesome<br>Blood</h1>
+<section class="hero"><a class="star" href="https://github.com/ngmisl/awesome-blood" target="_blank" rel="noopener"><span aria-hidden="true">★ </span>Star on GitHub</a><div class="mono">Curated list / checked 1 Jan 2027</div><nav class="mono" aria-label="Site"><a href="skill.md">Skill</a> / <a href="playbook.md">Playbook</a> / <a href="llms.txt">llms.txt</a> / <a href="index.md">Markdown</a></nav><h1>Awesome<br>Blood</h1>
 <div class="pixel" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
 <p>Resources for <a href="https://blood-lang.org/">Blood</a>, a memory-safe, pre-alpha systems language with refinement types, typed effects and no garbage collector.</p>
 <p><strong>Blood is live. Pre-alpha, experiments and policy cores, no production.</strong></p>
 <nav aria-label="On this page"><ul class="toc"><li><a href="#tools-from-the-blood-team">Official tools</a></li><li><a href="#apps">Apps</a></li><li><a href="#libraries-and-runtimes">Libraries</a></li><li><a href="#developer-tools">Developer tools</a></li><li><a href="#before-you-rely-on-it">Limits</a></li><li><a href="https://github.com/ngmisl/awesome-blood#contributing">Add your project</a></li></ul></nav></section>
 <!-- list:start. sync.py writes this part from README.md -->
-<div class="warn"><strong>Status.</strong> The compiler, stdlib, packages, apps and skills are public in anomalyco/blood (dev branch, MIT). Blood 0.0.29 is installed and tested here, checked 31 Dec 2026. Pre-alpha: no back-compat before 1.0, crypto and TLS unaudited, do not use it in production. More under <a href="#before-you-rely-on-it">Before you rely on it</a>.</div>
+<div class="warn"><strong>Status.</strong> The compiler, stdlib, packages, apps and skills are public in anomalyco/blood (dev branch, MIT). Blood 0.0.30 is installed and tested here, checked 1 Jan 2027. Pre-alpha: no back-compat before 1.0, crypto and TLS unaudited, do not use it in production. More under <a href="#before-you-rely-on-it">Before you rely on it</a>.</div>
 <h2 id="official">Official</h2>
 <div class="grid">
 <article class="card"><h3><a href="https://blood-lang.org/">blood-lang.org</a></h3><p>Site, tools and benchmarks.</p></article>
@@ -59,7 +59,7 @@ code{background:#263238;color:#fff8ec;padding:2px 6px}footer{margin-top:48px;pad
 </div>
 <h2 id="community-projects">Community projects</h2>
 <p>Descriptions read between 28 and 31 Dec 2026. Not tested here unless this page says so.</p>
-<p><strong>Which Blood?</strong> Version 0.0.29 refuses every project pinned to an older version, even to 0.0.28. To build a pinned project, install the version its entry names. The projects by ngmisl follow the latest Blood, and their tests passed here with 0.0.29.</p>
+<p><strong>Which Blood?</strong> Version 0.0.30 refuses every project pinned to an older version, even to 0.0.29. To build a pinned project, install the version its entry names. The projects by ngmisl follow the latest Blood, and their tests passed here with 0.0.30.</p>
 <h3 id="apps">Apps</h3>
 <div class="grid">
 <article class="card"><h4><a href="https://github.com/context-dot-dev/blood-browser">blood-browser</a></h4><p class="by">by Context.dev</p><p>Headless browser for scraping and automation: HTML, Markdown, screenshots and PDFs. Works with Playwright, Puppeteer, Selenium and MCP. Vendor claims: one 26 MB file, 3.8x faster and 34x less memory than headless Chromium on a 933-page crawl, 71% of the web platform's script tests pass. No security audit, and its worker processes are not a sandbox. Pinned to Blood 0.0.21. MIT.</p></article>
@@ -106,8 +106,8 @@ code{background:#263238;color:#fff8ec;padding:2px 6px}footer{margin-top:48px;pad
 <p>Fine for experiments and policy cores. No production and no client data.</p>
 <ul>
 <li><strong>Vendor claims stay vendor claims</strong> until somebody repeats them.</li>
-<li><strong>"Zero unsafe" is only true for the five tools' own code</strong> in 0.0.29, by text search, not by audit. <code>std.Unsafe</code> exists, and std, the compiler and local <code>ffi</code> packages can use it. Downloaded packages can't.</li>
-<li><strong>The ownership checker still accepts some unsafe programs</strong>, says Blood's own <a href="https://github.com/anomalyco/blood/blob/v0.0.29/.github/SECURITY.md">security policy</a>.</li>
+<li><strong>"Zero unsafe" is only true for the five tools' own code</strong> in 0.0.30, by text search, not by audit. <code>std.Unsafe</code> exists, and std, the compiler and local <code>ffi</code> packages can use it. Downloaded packages can't.</li>
+<li><strong>The ownership checker still accepts some unsafe programs</strong>, says Blood's own <a href="https://github.com/anomalyco/blood/blob/v0.0.30/.github/SECURITY.md">security policy</a>.</li>
 <li><strong>Crypto and TLS are unaudited.</strong></li>
 <li><strong>Ensures are runtime traps, not proofs.</strong> Refinement types do prove bounds at compile time.</li>
 <li><strong>The tools run on</strong> macOS arm64, Linux x86_64 and arm64 with glibc 2.34+, and Windows x86_64.</li>

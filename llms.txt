@@ -7,8 +7,8 @@ When to use this site: what Blood is, which tools and projects exist, what was t
 <!-- list:start. sync.py writes this part from README.md -->
 
 **Status.** The compiler, stdlib, packages, apps and skills are public in
-anomalyco/blood (dev branch, MIT). Blood 0.0.29 is installed and tested here,
-checked 31 Dec 2026. Pre-alpha: no back-compat before 1.0, crypto and TLS
+anomalyco/blood (dev branch, MIT). Blood 0.0.30 is installed and tested here,
+checked 1 Jan 2027. Pre-alpha: no back-compat before 1.0, crypto and TLS
 unaudited, do not use it in production. More under
 [Before you rely on it](#before-you-rely-on-it).
 
@@ -54,9 +54,9 @@ current ones are unproven. Unaudited binaries, no client data.
 
 Descriptions read between 28 and 31 Dec 2026. Not tested here unless this page says so.
 
-**Which Blood?** Version 0.0.29 refuses every project pinned to an older version,
-even to 0.0.28. To build a pinned project, install the version its entry names. The
-projects by ngmisl follow the latest Blood, and their tests passed here with 0.0.29.
+**Which Blood?** Version 0.0.30 refuses every project pinned to an older version,
+even to 0.0.29. To build a pinned project, install the version its entry names. The
+projects by ngmisl follow the latest Blood, and their tests passed here with 0.0.30.
 
 ### Apps
 
@@ -234,11 +234,11 @@ The tools by yuseferi are new, pinned to Blood 0.0.22, and MIT.
 Fine for experiments and policy cores. No production and no client data.
 
 - **Vendor claims stay vendor claims** until somebody repeats them.
-- **"Zero unsafe" is only true for the five tools' own code** in 0.0.29, by text
+- **"Zero unsafe" is only true for the five tools' own code** in 0.0.30, by text
   search, not by audit. `std.Unsafe` exists, and std, the compiler and local
   `ffi` packages can use it. Downloaded packages can't.
 - **The ownership checker still accepts some unsafe programs**, says Blood's own
-  [security policy](https://github.com/anomalyco/blood/blob/v0.0.29/.github/SECURITY.md).
+  [security policy](https://github.com/anomalyco/blood/blob/v0.0.30/.github/SECURITY.md).
 - **Crypto and TLS are unaudited.**
 - **Ensures are runtime traps, not proofs.** Refinement types do prove bounds at
   compile time.
