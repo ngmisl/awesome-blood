@@ -121,17 +121,15 @@ projects by ngmisl follow the latest Blood, and their tests passed here with 0.0
   Spanish, with clean voices. Measured on a single Mac, and on Windows only tried
   under Wine. Builds here with Blood 0.0.28, not run here. Apache-2.0.
 - [BloodBank](https://github.com/ngmisl/bloodbank) by ngmisl -
-  AI agent for the terminal. Works with a ChatGPT or Claude plan, through the
-  makers' own programs, or with a key for OpenAI, Anthropic, NanoGPT and similar
-  services. The commands it runs are locked into a sandbox: they see the project
-  but none of your other files, and have no internet until you allow it. Shortens
-  long output to save tokens. Carries tools of the Blood team, blood-pdf, blood-ocr
-  and the playbook of this list. Its [homepage](https://ngmisl.github.io/bloodbank/)
-  is an example of a static site in Blood: a Blood program writes the HTML, Markdown
-  and `llms.txt`, and two demos run as WebAssembly, 90 KB. BloodBank made it itself,
-  with small corrections by hand. Tested mostly against a stand-in service, and only
-  briefly with real models. 60 ways out of the sandbox were tried and none worked:
-  a test, not a proof, and no audit. Linux only. MITNC.
+  AI agent for the terminal. Works with a ChatGPT or Claude plan, through the makers'
+  own programs, or with a key for OpenAI, Anthropic, NanoGPT and similar services. The
+  commands it runs are locked into a sandbox: they see the project but none of your
+  other files, and have no internet until you allow it. Shortens long output to save
+  tokens. Carries tools of the Blood team, blood-pdf, blood-ocr and the playbook of
+  this list. Its [homepage](https://ngmisl.github.io/bloodbank/) is a static site made
+  with bloodpress, with two demos in WebAssembly. Tested mostly against a stand-in
+  service, and only briefly with real models. 60 ways out of the sandbox were tried
+  and none worked: a test, not a proof, and no audit. Linux only. MITNC.
 - [BloodRawr](https://github.com/Ennyw/bloodrawr) by Ennyw -
   Archive manager in a native window, and a joke about free trials that never
   end. Opens RAR, 7z, ZIP, TAR, ISO and more, makes ZIPs. 1.6 MB on Windows,
@@ -243,6 +241,13 @@ The tools by yuseferi are new, pinned to Blood 0.0.22, and MIT.
 - [blood-lychee](https://github.com/yuseferi/blood-lychee) by yuseferi -
   Finds broken links between files and headings in Markdown, the offline part
   of lychee. Does not check websites.
+- [bloodpress](https://github.com/ngmisl/bloodpress) by ngmisl -
+  Static site generator. A folder of Markdown goes in, a website comes out: HTML,
+  a Markdown twin of every page, `llms.txt` and a sitemap. Before it writes, it
+  reports dead links, missing pictures and typing mistakes with file and line. Its
+  [guide](https://ngmisl.github.io/bloodpress/) is made with it. No preview server,
+  no lists of posts, tags, feeds or search. Tried on Linux only. Needs Blood 0.0.30.
+  MITNC.
 - [Blood Probe](https://github.com/liqdmetal/blood-probe) by liqdmetal -
   Compares Blood releases on the same workloads and isolates regressions in
   packages. Saved results can be replayed offline, without Blood.
