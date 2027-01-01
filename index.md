@@ -106,7 +106,8 @@ projects by ngmisl follow the latest Blood, and their tests passed here with 0.0
   AI agent for the terminal. Works with a ChatGPT or Claude plan, through the makers'
   own programs, or with a key for OpenAI, Anthropic, NanoGPT and similar services. The
   commands it runs are locked into a sandbox: they see the project but none of your
-  other files, and have no internet until you allow it. Shortens long output to save
+  other files, and have no internet until you allow it, and then only public
+  addresses, nothing on your computer or home network. Shortens long output to save
   tokens. Carries tools of the Blood team, blood-pdf, blood-ocr and the playbook of
   this list. Its [homepage](https://ngmisl.github.io/bloodbank/) is a static site made
   with bloodpress, with two demos in WebAssembly. Tested mostly against a stand-in
