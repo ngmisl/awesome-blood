@@ -130,6 +130,13 @@ projects by ngmisl follow the latest Blood, and their tests passed here with 0.0
   nostr-rs-relay and Haven at most tasks. Needs the C library libsecp256k1,
   and a proxy for TLS. An experiment by its own README, not audited: keep
   backups. Made with Blood 0.0.26. MIT.
+- [Cadaver](https://github.com/Archee-Studio/cadaver) by Archee-Studio -
+  Headless CAD program for the command line: reads, edits and converts DWG and
+  DXF drawings and renders them to PNG, SVG and PDF. A port of the Rust library
+  acadrust. Research preview: a conversion can leave out records it can't store and
+  counts them, constraints are kept but not solved, and recent output has not been
+  opened in AutoCAD, so work on copies. macOS and Linux. Made with Blood 0.0.30:
+  `blood check` passes here, its 1,690 tests were not run here. MPL-2.0.
 - [cordn-connector](https://github.com/ngmisl/cordn-connector) by ngmisl -
   Bot that posts GitHub repository updates to a Cordn chat, this list's
   updates included. Git and the official Cordn client do the network and
