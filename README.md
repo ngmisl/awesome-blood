@@ -161,6 +161,16 @@ projects by ngmisl follow the latest Blood, and their tests passed here with 0.0
   pasting. Needs the Accessibility permission. Version 0.0.1, built from source, only
   for Apple silicon with macOS 15 or later. Most of the code that touches the Mac was
   read here, the app was not run. Blood 0.0.28. MIT.
+- [Hemoglobin](https://github.com/G-man3207/Hemoglobin) by G-man3207 -
+  Web browser with an engine of its own: HTML, CSS, JavaScript, WebAssembly, layout,
+  fonts and network code are Blood, and by its README nothing comes from another
+  browser. For people and for agents: over MCP an agent can work in the tab you have
+  open, once you allow it, and Playwright and Puppeteer can drive it. One file of 42 MB
+  on Linux, also for macOS and Windows, where the window is newer. Each page runs in a
+  locked process. Its own benchmark next to Chrome 158: 43 instead of 346 MiB with one
+  page open, but 17.7 instead of 23.5 in Speedometer, as it has no JIT. Young, many sites
+  work and some don't, and nobody has audited its security: no banking in it. The code
+  of its sandbox was read here, the browser was not run. Pinned to Blood 0.0.26. GPL-3.0.
 - [KiCad Blood](https://github.com/BackplaneWorks/kicad-blood) by BackplaneWorks -
   Port of KiCad's board and schematic engine from C++, with a desktop editor in
   Rust. Opens and saves KiCad 10 files, runs ERC and DRC, exports fabrication
