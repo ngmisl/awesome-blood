@@ -181,12 +181,12 @@ projects by ngmisl follow the latest Blood, and their tests passed here with 0.0
   Web browser with an engine of its own: HTML, CSS, JavaScript, WebAssembly, layout,
   fonts and network code are Blood, and by its README nothing comes from another
   browser. For people and for agents: over MCP an agent can work in the tab you have
-  open, once you allow it, and Playwright and Puppeteer can drive it. One file of 42 MB
+  open, once you allow it, and Playwright and Puppeteer can drive it. One file of 43 MB
   on Linux, also for macOS and Windows, where the window is newer. Each page runs in a
-  locked process. Its own benchmark next to Chrome 158: 43 instead of 346 MiB with one
-  page open, but 17.7 instead of 23.5 in Speedometer, as it has no JIT. Young, many sites
+  locked process. Its own benchmark of 0.10.0 next to Chrome 158: 44 instead of 347 MiB
+  with one page open, but 17.0 instead of 23.4 in Speedometer, as it has no JIT. Young, many sites
   work and some don't, and nobody has audited its security: no banking in it. The code
-  of its sandbox was read here, the browser was not run. Pinned to Blood 0.0.26. GPL-3.0.
+  that locks the pages in was read here, the browser was not run. Pinned to Blood 0.0.26. GPL-3.0.
 - [KiCad Blood](https://github.com/BackplaneWorks/kicad-blood) by BackplaneWorks -
   Port of KiCad's board and schematic engine from C++, with a desktop editor in
   Rust. Opens and saves KiCad 10 files, runs ERC and DRC, exports fabrication
