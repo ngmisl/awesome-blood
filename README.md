@@ -246,6 +246,9 @@ projects by ngmisl follow the latest Blood, and their tests passed here with 0.0
   name React Bits as their source, and
   [that licence](https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md)
   doesn't allow redistributing its components, "ported" versions included.
+- [Tokiobleeds](https://github.com/yuriharrison/Tokiobleeds) by yuriharrison -
+  Runs nonblocking TCP connections on one thread. The sockets use plain TCP.
+  Tested with Blood 0.0.28. MIT.
 
 ### Developer tools
 
