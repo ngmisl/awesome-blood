@@ -170,6 +170,12 @@ projects by ngmisl follow the latest Blood, and their tests passed here with 0.0
   written in Blood: a fake internet that records what an agent sends. The
   policy core is Rust, proved with rsattle. The sinkhole is tested, not proved,
   and uses Blood's unaudited TLS. MITNC.
+- [Overwatch](https://github.com/trimdev/overwatch) by trimdev -
+  macOS system monitor in a strip beside the Dock: CPU, GPU, memory, temperature,
+  power, network, disk and the busiest process. Calls AppKit from Blood, with no
+  C, Objective-C or Swift and no dependencies. Apple silicon with macOS 15 or later
+  only, and you build it yourself: there is no notarized download. Runs without
+  root, so it can't name a system process as the busiest. Blood 0.0.25, pinned. MIT.
 
 ### Libraries and runtimes
 
