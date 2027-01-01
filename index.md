@@ -108,9 +108,12 @@ projects by ngmisl follow the latest Blood, and their tests passed here with 0.0
   services. The commands it runs are locked into a sandbox: they see the project
   but none of your other files, and have no internet until you allow it. Shortens
   long output to save tokens. Carries tools of the Blood team, blood-pdf, blood-ocr
-  and the playbook of this list. So far tested only against a stand-in service, not
-  with a real plan, key or model. 60 ways out of the sandbox were tried and none
-  worked: a test, not a proof, and no audit. Linux only. MITNC.
+  and the playbook of this list. Its [homepage](https://ngmisl.github.io/bloodbank/)
+  is an example of a static site in Blood: a Blood program writes the HTML, Markdown
+  and `llms.txt`, and two demos run as WebAssembly, 90 KB. BloodBank made it itself,
+  with small corrections by hand. Tested mostly against a stand-in service, and only
+  briefly with real models. 60 ways out of the sandbox were tried and none worked:
+  a test, not a proof, and no audit. Linux only. MITNC.
 - [BloodRawr](https://github.com/Ennyw/bloodrawr) by Ennyw -
   Archive manager in a native window, and a joke about free trials that never
   end. Opens RAR, 7z, ZIP, TAR, ISO and more, makes ZIPs. 1.6 MB on Windows,
