@@ -52,7 +52,7 @@ current ones are unproven. Unaudited binaries, no client data.
 
 ## Community projects
 
-Descriptions read between 28 and 31 Dec 2026. Not tested here unless this page says so.
+Descriptions read between 28 Dec 2026 and 1 Jan 2027. Not tested here unless this page says so.
 
 **Which Blood?** Version 0.0.30 refuses every project pinned to an older version,
 even to 0.0.29. To build a pinned project, install the version its entry names. The
@@ -181,6 +181,16 @@ projects by ngmisl follow the latest Blood, and their tests passed here with 0.0
   compiler and virtual machine, native or in the browser.
   [Playground](https://cortesi.github.io/blu/). Experimental, no class
   declarations yet. Pinned to Blood 0.0.20. MIT.
+- [SerumUI](https://github.com/rishabhx29/serumui) by rishabhx29 -
+  UI components you copy into your app: 151 by its README, built on `pkg/ui`, with
+  six palettes, 30 shaders, a native gallery and a
+  [browser showcase](https://serumbits.pages.dev/). The text and Markdown
+  editors do plain editing, not rich text, and Windows is experimental.
+  `blood check` passes here with 0.0.29 and 0.0.30. Its author reports 51 passing
+  tests on 0.0.29, not run here. MIT, by its own licence file. 58 components
+  name React Bits as their source, and
+  [that licence](https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md)
+  doesn't allow redistributing its components, "ported" versions included.
 
 ### Developer tools
 
