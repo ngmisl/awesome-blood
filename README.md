@@ -199,6 +199,13 @@ projects by ngmisl follow the latest Blood, and their tests passed here with 0.0
   compiler and virtual machine, native or in the browser.
   [Playground](https://cortesi.github.io/blu/). Experimental, no class
   declarations yet. Pinned to Blood 0.0.20. MIT.
+- [SerumUI](https://github.com/rishabhx29/serumui) by rishabhx29 -
+  Copy-paste UI component library and registry for Blood: 151 components built
+  on `pkg/ui` and `ui.kit`, six palettes and 30 shaders, with a
+  [browser showcase](https://serumbits.pages.dev/) and a native gallery. No
+  runtime package to import. The text and Markdown editors cover plain editing
+  and preview, not rich text; Windows `pkg/ui` support is still experimental.
+  Tested on Blood 0.0.29: `blood check` and 51 tests pass. MIT.
 
 ### Developer tools
 
