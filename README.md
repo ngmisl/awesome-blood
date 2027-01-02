@@ -70,7 +70,7 @@ current ones are unproven. Unaudited binaries, no client data.
 
 ## Community projects
 
-Descriptions read between 28 Dec 2026 and 1 Jan 2027. Not tested here unless this page says so.
+Descriptions read between 28 Dec 2026 and 2 Jan 2027. Not tested here unless this page says so.
 
 **Which Blood?** Version 0.0.30 refuses every project pinned to an older version,
 even to 0.0.29. To build a pinned project, install the version its entry names. The
@@ -246,6 +246,14 @@ projects by ngmisl follow the latest Blood, and their tests passed here with 0.0
   name React Bits as their source, and
   [that licence](https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md)
   doesn't allow redistributing its components, "ported" versions included.
+- [Tokiobleeds](https://github.com/yuriharrison/Tokiobleeds) by yuriharrison -
+  Runs many TCP connections on one thread without blocking, with time limits, and
+  spreads work over up to 64 workers that stop together. Covers a part of what Tokio
+  does for Rust: plain TCP only, so encryption is up to your app, no UDP or name
+  lookup, and one slow callback holds up every connection of its loop. In its own
+  benchmark on one Mac it needs about half of Go's memory at similar speed. macOS and
+  Linux. Tested by its author with Blood 0.0.28. The library was read here and
+  `blood check` passes with 0.0.30, its tests were not run here. MIT.
 
 ### Developer tools
 
