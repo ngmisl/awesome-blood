@@ -164,6 +164,10 @@ projects by ngmisl follow the latest Blood, and their tests passed here with 0.0
   counts them, constraints are kept but not solved, and recent output has not been
   opened in AutoCAD, so work on copies. macOS and Linux. Made with Blood 0.0.30:
   `blood check` passes here, its 1,690 tests were not run here. MPL-2.0.
+- [Coldblood](https://github.com/0motionguy/coldblood) by 0motionguy -
+  Turns web pages, PDFs and Office files into Markdown and crawls websites. The
+  engines are Blood in WebAssembly, the program around them is TypeScript. Formulas
+  in PDFs have not been measured yet. Made with Blood 0.0.30. MIT.
 - [cordn-connector](https://github.com/ngmisl/cordn-connector) by ngmisl -
   Bot that posts GitHub repository updates to a Cordn chat, this list's
   updates included. Git and the official Cordn client do the network and
