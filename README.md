@@ -177,6 +177,7 @@ projects by ngmisl follow the latest Blood, and their tests passed here with 0.0
   pasting. Needs the Accessibility permission. Version 0.0.1, built from source, only
   for Apple silicon with macOS 15 or later. Most of the code that touches the Mac was
   read here, the app was not run. Blood 0.0.28. MIT.
+- [Hemo](https://github.com/dazacode/hemo) by dazacode - Browser-based creative workspace for animation, music, and video, with a Blood/WebAssembly core. Early alpha.
 - [Hemoglobin](https://github.com/G-man3207/Hemoglobin) by G-man3207 -
   Web browser with an engine of its own: HTML, CSS, JavaScript, WebAssembly, layout,
   fonts and network code are Blood, and by its README nothing comes from another
