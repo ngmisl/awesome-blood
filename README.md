@@ -164,6 +164,15 @@ projects by ngmisl follow the latest Blood, and their tests passed here with 0.0
   counts them, constraints are kept but not solved, and recent output has not been
   opened in AutoCAD, so work on copies. macOS and Linux. Made with Blood 0.0.30:
   `blood check` passes here, its 1,690 tests were not run here. MPL-2.0.
+- [Coldblood](https://github.com/0motionguy/coldblood) by 0motionguy -
+  Turns web pages, PDFs, scans and Office files into Markdown, crawls websites and
+  says what they are built with. Command line, library and MCP server. Its nine
+  engines are Blood in WebAssembly and ask for no files or network, the program
+  around them is TypeScript and needs Node.js. Builds on Blood Browser, bloodparse
+  and pdfsheaf. A crawl ignores `robots.txt` unless you add `--robots`. Scans only in
+  Latin letters, and formulas in PDFs have not been measured yet. Made with Blood
+  0.0.30: `blood check` passes here for five engines, the other four fetch sources
+  first and were not checked. Tests not run here. MIT.
 - [cordn-connector](https://github.com/ngmisl/cordn-connector) by ngmisl -
   Bot that posts GitHub repository updates to a Cordn chat, this list's
   updates included. Git and the official Cordn client do the network and
