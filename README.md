@@ -241,6 +241,16 @@ projects by ngmisl follow the latest Blood, and their tests passed here with 0.0
   so on Linux it needs SQL Server 2025. Uses Blood's unaudited TLS. A preview for
   development and evaluation, by its own README. All 893 offline tests pass here,
   not tried here with a real SQL Server. Pinned to Blood 0.0.28. MIT.
+- [BloodChat](https://github.com/bloodchat/core) by bloodchat -
+  Building blocks for encrypted chat without a server of your own: direct
+  connections or the I2P network, direct messages, rooms, files, and audio and
+  video frames. Keys are agreed with X25519 and ML-KEM-768 together, against future
+  quantum computers too. A library, no finished app yet.
+  [Website](https://bloodchat.github.io/). Pre-alpha and unaudited, so don't trust it
+  with real secrets. Group encryption with PQ-MLS and the C interface are planned
+  and not in the code yet. ML-KEM is C code (mlkem-native), OpenSSL 3.5 is optional.
+  Made with Blood 0.0.30: `blood check` passes here, its 267 tests were not run
+  here. Its README says MIT, its licence file is AGPL-3.0.
 - [blu](https://github.com/cortesi/blu) by cortesi -
   Luau, the scripting language, embedded in Blood: type checker, bytecode
   compiler and virtual machine, native or in the browser.
