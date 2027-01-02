@@ -241,6 +241,12 @@ projects by ngmisl follow the latest Blood, and their tests passed here with 0.0
   so on Linux it needs SQL Server 2025. Uses Blood's unaudited TLS. A preview for
   development and evaluation, by its own README. All 893 offline tests pass here,
   not tried here with a real SQL Server. Pinned to Blood 0.0.28. MIT.
+- [BloodChat](https://bloodchat.github.io/) by bloodchat -
+  Sans-I/O post-quantum P2P communications framework using hybrid X25519 +
+  ML-KEM-768 (PQNoise_XX), PQ-MLS rooms, SFrame audio/video, and I2P SAMv3.3
+  as its sole blind relay layer. Pre-alpha and unaudited; core packages,
+  extensions, and C ABI are under active development. Targets Blood 0.0.30.
+  MIT.
 - [blu](https://github.com/cortesi/blu) by cortesi -
   Luau, the scripting language, embedded in Blood: type checker, bytecode
   compiler and virtual machine, native or in the browser.
