@@ -159,6 +159,16 @@ projects by ngmisl follow the latest Blood, and their tests passed here with 0.0
   pasting. Needs the Accessibility permission. Version 0.0.1, built from source, only
   for Apple silicon with macOS 15 or later. Most of the code that touches the Mac was
   read here, the app was not run. Blood 0.0.28. MIT.
+- [Hemo](https://github.com/dazacode/hemo) by dazacode -
+  Animation, music and video editor in a browser tab, without an account
+  ([open it](https://dazacode.github.io/hemo/app/)). Draw frame by frame, animate in 2D
+  and 3D, write the score, cut the film and export MP4 or WebM. The core is Blood as
+  WebAssembly, partly ported from projects that it names. A local server adds agents
+  over MCP, Blender and audio plugins, and listens only on your own computer. Early
+  alpha: used mostly in Chrome on Apple silicon, Windows is experimental, phones were
+  only emulated. Projects stay in the browser, so save files of them. `blood check`
+  passes here, it was not run. Not the browser Hemoglobin, whose command is also
+  `hemo`. Pinned to Blood 0.0.30. AGPL-3.0.
 - [Hemoglobin](https://github.com/G-man3207/Hemoglobin) by G-man3207 -
   Web browser with an engine of its own: HTML, CSS, JavaScript, WebAssembly, layout,
   fonts and network code are Blood, and by its README nothing comes from another
